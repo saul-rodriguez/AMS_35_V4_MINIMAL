@@ -1,0 +1,20 @@
+
+// Library name: CHARACTERIZATION
+// Cell name: NOISE_NMOS
+// View name: schematic
+MN0 (net5 net4 0 0) modn w=W l=L \
+        as=(8.5e-07*W*(2-fmod(NF,2))+int((NF-1)/2)*2*5e-07*W)/NF \
+        ad=(8.5e-07*W*fmod(NF,2)+int(NF/2)*2*5e-07*W)/NF \
+        ps=((2*8.5e-07+W)*(2-fmod(NF,2))+int((NF-1)/2)*4*5e-07)/NF \
+        pd=((2*8.5e-07+W)*fmod(NF,2)+int(NF/2)*4*5e-07)/NF nrd=5e-07/W \
+        nrs=5e-07/W ng=NF
+V0 (net3 0) vsource dc=VDS type=dc
+I1 (0 net5) isource dc=IDS type=dc
+E0 (net1 0 net2 net3) vcvs gain=1000 min=0 max=3.3
+R1 (net5 net2) resistor r=100M isnoisy=no
+R0 (net4 net1) resistor r=100M isnoisy=no
+C2 (net7 net4) capacitor c=1
+C1 (net6 net5) capacitor c=1
+C0 (net2 0) capacitor c=1
+IPRB0 (0 net6) iprobe
+V1 (net7 0) vsource type=sine

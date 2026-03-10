@@ -1,0 +1,1 @@
+/home/saul/projects/AMS35_DIG/test_mix/genus/genus_output/counter_synth.v

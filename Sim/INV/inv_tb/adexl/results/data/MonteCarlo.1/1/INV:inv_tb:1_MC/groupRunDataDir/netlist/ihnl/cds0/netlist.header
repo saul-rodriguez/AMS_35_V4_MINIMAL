@@ -1,0 +1,7 @@
+
+// Library name: TEST_PDK
+// Cell name: inv
+// View name: schematic
+// Inherited view list: verilogams schematic veriloga behavioral
+// functional module spectre symbol
+subckt inv GNDA IN OUT VDDA

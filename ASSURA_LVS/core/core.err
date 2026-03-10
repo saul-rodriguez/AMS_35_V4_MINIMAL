@@ -1,0 +1,768 @@
+================================================================================
+Rule No. 44 : # INFO: Set -resimulate_extracted- Switch for QRC! #
+
+Real Error Count : 33; Flat Error Count : 117
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : XOR2X1 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 57.100       62.550      67.200       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      9.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : XNOR2X2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                113.100      135.350     123.200      148.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      9.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : NOR2X3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 8                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        8                 38.900       83.350      44.800       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : HAX3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 6                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        6                 38.900       62.550      53.200       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     13.450     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : FILLCAPX8 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                125.650       62.550     138.650       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.900     -1.350     12.100     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : FILLCAPX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 3                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        3                 85.050       62.550      92.450       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.900     -1.350      6.500     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : FILLCAPX2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 6                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        6                 82.250       72.950      86.850       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.900     -1.350      3.700     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : DFX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 6                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        6                 55.700       93.750      79.800      106.850
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     23.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : DFX3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                 79.500       83.350     103.600       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     23.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKINVX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                110.300      124.950     114.800      138.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      3.650     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX6 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                134.100      104.150     141.400      117.250
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      6.450     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                28                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1       28                 36.100       72.950      42.000       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX32 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                122.900       83.350     141.400       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     17.650     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                121.500      135.350     127.400      148.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX24 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                121.500      114.550     135.800      127.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     13.450     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX16 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 8                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        8                 68.300       62.550      79.800       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     10.650     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX12 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 5                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        5                 43.100       83.350      51.800       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      7.850     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : BUFX2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 75.300      124.950      81.200      138.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                13                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1       13                 68.300       72.950      74.200       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : AOI22X3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 7                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        7                 40.300       72.950      49.000       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      7.850     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                 86.400       23.650      92.950       32.150
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.250      0.500      6.300      9.000
+
+--------------------------------------------------------------------------------
+Cell Name : counter layout COUNTER
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                            11             11                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 25.250       48.300     150.850      162.700
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X        5.100      0.000    121.300    114.400
+   2      X       28.850     27.350     29.950     35.050
+   3      X       31.650     79.350     32.750     87.050
+   4      X       35.850     37.750     36.950     45.450
+   5      X       66.700     27.350     69.150     35.050
+   6      X       84.850     58.550     85.950     66.250
+   7      X       96.050     48.150     97.150     55.850
+   8      X       96.050     68.950     97.150     76.650
+   9      X      101.650     37.750    102.750     45.450
+  10      X      117.100     27.350    121.300    114.400
+  11      X      121.300      0.000    130.700    114.400
+
+--------------------------------------------------------------------------------
+Cell Name : core layout MINIMAL_CORE
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 25.250       16.400     166.800      168.300
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       25.250     16.400    166.800    168.300
+
+================================================================================
+Rule No. 45 : # C35B4 ENG - 183 Rev9 (Last updated 26-Apr-2017 12:48) #
+
+Real Error Count : 33; Flat Error Count : 117
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : XOR2X1 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 57.100       62.550      67.200       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      9.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : XNOR2X2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                113.100      135.350     123.200      148.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      9.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : NOR2X3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 8                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        8                 38.900       83.350      44.800       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : HAX3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 6                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        6                 38.900       62.550      53.200       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     13.450     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : FILLCAPX8 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                125.650       62.550     138.650       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.900     -1.350     12.100     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : FILLCAPX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 3                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        3                 85.050       62.550      92.450       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.900     -1.350      6.500     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : FILLCAPX2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 6                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        6                 82.250       72.950      86.850       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.900     -1.350      3.700     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : DFX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 6                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        6                 55.700       93.750      79.800      106.850
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     23.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : DFX3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                 79.500       83.350     103.600       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     23.250     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKINVX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                110.300      124.950     114.800      138.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      3.650     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX6 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                134.100      104.150     141.400      117.250
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      6.450     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX4 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                28                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1       28                 36.100       72.950      42.000       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX32 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                122.900       83.350     141.400       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     17.650     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                121.500      135.350     127.400      148.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX24 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                121.500      114.550     135.800      127.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     13.450     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX16 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 8                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        8                 68.300       62.550      79.800       75.650
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350     10.650     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX12 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 5                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        5                 43.100       83.350      51.800       96.450
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      7.850     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : BUFX2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 75.300      124.950      81.200      138.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : CLKBUFX2 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                13                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1       13                 68.300       72.950      74.200       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      5.050     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : AOI22X3 layout CORELIBD
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 7                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        7                 40.300       72.950      49.000       86.050
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.850     -1.350      7.850     11.750
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 2                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        2                 86.400       23.650      92.950       32.150
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.250      0.500      6.300      9.000
+
+--------------------------------------------------------------------------------
+Cell Name : counter layout COUNTER
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                            11             11                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 25.250       48.300     150.850      162.700
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X        5.100      0.000    121.300    114.400
+   2      X       28.850     27.350     29.950     35.050
+   3      X       31.650     79.350     32.750     87.050
+   4      X       35.850     37.750     36.950     45.450
+   5      X       66.700     27.350     69.150     35.050
+   6      X       84.850     58.550     85.950     66.250
+   7      X       96.050     48.150     97.150     55.850
+   8      X       96.050     68.950     97.150     76.650
+   9      X      101.650     37.750    102.750     45.450
+  10      X      117.100     27.350    121.300    114.400
+  11      X      121.300      0.000    130.700    114.400
+
+--------------------------------------------------------------------------------
+Cell Name : core layout MINIMAL_CORE
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 25.250       16.400     166.800      168.300
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       25.250     16.400    166.800    168.300
+

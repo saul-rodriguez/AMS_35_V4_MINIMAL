@@ -1,0 +1,3 @@
+projectDir = '"./Sim"
+designInfo = '("TEST_PDK" "inv_tb" "schematic" "spectre")
+descriptionText = "None"

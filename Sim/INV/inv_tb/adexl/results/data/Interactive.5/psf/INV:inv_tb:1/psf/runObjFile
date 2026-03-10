@@ -1,0 +1,413 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Mar  4 08:10:41 2026"
+"date" "Mar  4 08:10:41 2026"
+"simulator" "spectre"
+"netlistDir" "../netlist"
+"axlParamFlag" "true"
+ "externalSweepVariableCount" 3
+"axlDependentVarFlag" "true"
+"paramName" "#maeCorner"
+ "#maeCorner_num" 17
+"#maeCorner_name_1" "nom"
+"#maeCorner_name_2" "C1_0"
+"#maeCorner_name_3" "C1_1"
+"#maeCorner_name_4" "C1_2"
+"#maeCorner_name_5" "C1_3"
+"#maeCorner_name_6" "C1_4"
+"#maeCorner_name_7" "C1_5"
+"#maeCorner_name_8" "C1_6"
+"#maeCorner_name_9" "C1_7"
+"#maeCorner_name_10" "C1_8"
+"#maeCorner_name_11" "C1_9"
+"#maeCorner_name_12" "C1_10"
+"#maeCorner_name_13" "C1_11"
+"#maeCorner_name_14" "C1_12"
+"#maeCorner_name_15" "C1_13"
+"#maeCorner_name_16" "C1_14"
+"#maeCorner_name_17" "C1_15"
+ "#maeCorner_param_set_num" 3
+"#maeCorner_param_name_1" "modelFiles"
+"#maeCorner_param_name_2" "VDD"
+"#maeCorner_param_name_3" "temperature"
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Root" "runObject" (
+("")
+""
+("modelFiles")
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 2.970000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=-40.0" "runObject" (
+(
+"../../../14/INV:inv_tb:1/psf/logFile"
+"../../../14/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_12"
+ "#pointID" 14
+"netlistDir" "../../../14/INV:inv_tb:1/netlist"
+"dataDir" "../../../14/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 2.970000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=-40.0" "runObject" (
+(
+"../../../10/INV:inv_tb:1/psf/logFile"
+"../../../10/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_8"
+ "#pointID" 10
+"netlistDir" "../../../10/INV:inv_tb:1/netlist"
+"dataDir" "../../../10/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 2.970000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=-40.0" "runObject" (
+(
+"../../../6/INV:inv_tb:1/psf/logFile"
+"../../../6/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_4"
+ "#pointID" 6
+"netlistDir" "../../../6/INV:inv_tb:1/netlist"
+"dataDir" "../../../6/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 2.970000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=-40.0" "runObject" (
+(
+"../../../2/INV:inv_tb:1/psf/logFile"
+"../../../2/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_0"
+ "#pointID" 2
+"netlistDir" "../../../2/INV:inv_tb:1/netlist"
+"dataDir" "../../../2/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 3.630000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=-40.0" "runObject" (
+(
+"../../../16/INV:inv_tb:1/psf/logFile"
+"../../../16/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_14"
+ "#pointID" 16
+"netlistDir" "../../../16/INV:inv_tb:1/netlist"
+"dataDir" "../../../16/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 3.630000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=-40.0" "runObject" (
+(
+"../../../12/INV:inv_tb:1/psf/logFile"
+"../../../12/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_10"
+ "#pointID" 12
+"netlistDir" "../../../12/INV:inv_tb:1/netlist"
+"dataDir" "../../../12/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 3.630000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=-40.0" "runObject" (
+(
+"../../../8/INV:inv_tb:1/psf/logFile"
+"../../../8/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_6"
+ "#pointID" 8
+"netlistDir" "../../../8/INV:inv_tb:1/netlist"
+"dataDir" "../../../8/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 3.630000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=-40.0" "runObject" (
+(
+"../../../4/INV:inv_tb:1/psf/logFile"
+"../../../4/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_2"
+ "#pointID" 4
+"netlistDir" "../../../4/INV:inv_tb:1/netlist"
+"dataDir" "../../../4/INV:inv_tb:1"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmostm,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "processOption.scs,cmos53.scs:cmostm,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmostm,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.3" "runObject" (
+("")
+"modelFiles=processOption.scs,cmos53.scs:cmostm,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm"
+("temperature")
+) PROP(
+ "VDD" 3.300000e+00
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmostm,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.3,temperature=27.0" "runObject" (
+(
+"../../../1/INV:inv_tb:1/psf/logFile"
+"../../../1/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmostm,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.3"
+()
+) PROP(
+"#maeCorner" "nom"
+ "#pointID" 1
+"netlistDir" "../../../1/INV:inv_tb:1/netlist"
+"dataDir" "../../../1/INV:inv_tb:1"
+ "temperature" 2.700000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=85.0" "runObject" (
+(
+"../../../15/INV:inv_tb:1/psf/logFile"
+"../../../15/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_13"
+ "#pointID" 15
+"netlistDir" "../../../15/INV:inv_tb:1/netlist"
+"dataDir" "../../../15/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=85.0" "runObject" (
+(
+"../../../11/INV:inv_tb:1/psf/logFile"
+"../../../11/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_9"
+ "#pointID" 11
+"netlistDir" "../../../11/INV:inv_tb:1/netlist"
+"dataDir" "../../../11/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=85.0" "runObject" (
+(
+"../../../7/INV:inv_tb:1/psf/logFile"
+"../../../7/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_5"
+ "#pointID" 7
+"netlistDir" "../../../7/INV:inv_tb:1/netlist"
+"dataDir" "../../../7/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97,temperature=85.0" "runObject" (
+(
+"../../../3/INV:inv_tb:1/psf/logFile"
+"../../../3/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=2.97"
+()
+) PROP(
+"#maeCorner" "C1_1"
+ "#pointID" 3
+"netlistDir" "../../../3/INV:inv_tb:1/netlist"
+"dataDir" "../../../3/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=85.0" "runObject" (
+(
+"../../../17/INV:inv_tb:1/psf/logFile"
+"../../../17/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswz,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_15"
+ "#pointID" 17
+"netlistDir" "../../../17/INV:inv_tb:1/netlist"
+"dataDir" "../../../17/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=85.0" "runObject" (
+(
+"../../../13/INV:inv_tb:1/psf/logFile"
+"../../../13/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmosws,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_11"
+ "#pointID" 13
+"netlistDir" "../../../13/INV:inv_tb:1/netlist"
+"dataDir" "../../../13/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=85.0" "runObject" (
+(
+"../../../9/INV:inv_tb:1/psf/logFile"
+"../../../9/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswp,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_7"
+ "#pointID" 9
+"netlistDir" "../../../9/INV:inv_tb:1/netlist"
+"dataDir" "../../../9/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63,temperature=85.0" "runObject" (
+(
+"../../../5/INV:inv_tb:1/psf/logFile"
+"../../../5/INV:inv_tb:1/psf/artistLogFile"
+)
+"modelFiles=processOption.scs,cmos53.scs:cmoswo,res.scs:restm,cap.scs:captm,bip.scs:biptm,ind.scs:indtm,esddiode.scs:esddiodetm,VDD=3.63"
+()
+) PROP(
+"#maeCorner" "C1_3"
+ "#pointID" 5
+"netlistDir" "../../../5/INV:inv_tb:1/netlist"
+"dataDir" "../../../5/INV:inv_tb:1"
+ "temperature" 8.500000e+01
+)
+
+END

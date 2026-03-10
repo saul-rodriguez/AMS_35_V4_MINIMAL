@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Mar  4 07:31:53 2026 
+Best design point: 1
+Design specs: 
+	INV:inv_tb:1	corner	Nominal - 
+Design parameters: 
+	VDD		3.3
+
+Interactive.4
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.4 completed. 
+Current time: Wed Mar  4 07:31:56 2026 

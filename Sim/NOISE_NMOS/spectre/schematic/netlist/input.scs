@@ -1,0 +1,52 @@
+// Generated for: spectre
+// Generated on: Mar 10 06:30:59 2026
+// Design library name: CHARACTERIZATION
+// Design cell name: NOISE_NMOS
+// Design view name: schematic
+simulator lang=spectre
+global 0
+include "/opt/pdk/ams/410/spectre/c35/soac/soac.scs"
+parameters W=1e-05 L=2e-06 NF=5 VDS=1.5 IDS=1.5e-05
+include "/opt/pdk/ams/410/spectre/c35/soac/processOption.scs"
+include "/opt/pdk/ams/410/spectre/c35/soac/cmos53.scs" section=cmostm
+include "/opt/pdk/ams/410/spectre/c35/soac/res.scs" section=restm
+include "/opt/pdk/ams/410/spectre/c35/soac/cap.scs" section=captm
+include "/opt/pdk/ams/410/spectre/c35/soac/bip.scs" section=biptm
+include "/opt/pdk/ams/410/spectre/c35/soac/ind.scs" section=indtm
+include "/opt/pdk/ams/410/spectre/c35/soac/esddiode.scs" section=esddiodetm
+
+// Library name: CHARACTERIZATION
+// Cell name: NOISE_NMOS
+// View name: schematic
+MN0 (net5 net4 0 0) modn w=W l=L \
+        as=(8.5e-07*W*(2-fmod(NF,2))+int((NF-1)/2)*2*5e-07*W)/NF \
+        ad=(8.5e-07*W*fmod(NF,2)+int(NF/2)*2*5e-07*W)/NF \
+        ps=((2*8.5e-07+W)*(2-fmod(NF,2))+int((NF-1)/2)*4*5e-07)/NF \
+        pd=((2*8.5e-07+W)*fmod(NF,2)+int(NF/2)*4*5e-07)/NF nrd=5e-07/W \
+        nrs=5e-07/W ng=NF
+V0 (net3 0) vsource dc=VDS type=dc
+I1 (0 net5) isource dc=IDS type=dc
+E0 (net1 0 net2 net3) vcvs gain=1000 min=0 max=3.3
+R1 (net5 net2) resistor r=100M isnoisy=no
+R0 (net4 net1) resistor r=100M isnoisy=no
+C2 (net7 net4) capacitor c=1
+C1 (net6 net5) capacitor c=1
+C0 (net2 0) capacitor c=1
+IPRB0 (0 net6) iprobe
+V1 (net7 0) vsource type=sine
+simulatorOptions options psfversion="1.4.0" reltol=100e-6 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 homotopy=all limit=delta scalem=1.0 \
+    scale=1.0 compatible=spice2 gmin=1e-12 rforce=1 maxnotes=5 maxwarns=5 \
+    digits=5 cols=80 pivrel=1e-3 sensfile="../psf/sens.output" \
+    checklimitdest=psf enable_pre_ver=yes ignorezerovar=yes 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+noise noise start=0.01 stop=100G dec=30 oprobe=IPRB0 iprobe=V1 \
+    annotate=status 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

@@ -1,0 +1,144 @@
+
+// All generic devices to be preserved
+lvs_preserve_cells SP014S300D#20auLvs#20SPIRALS_4M SP020S180D#20auLvs#20SPIRALS_4M SP026S200D#20auLvs#20SPIRALS_4M SP037S180D#20auLvs#20SPIRALS_4M SP047S180D#20auLvs#20SPIRALS_4M SP050S155D#20auLvs#20SPIRALS_4M SP090S155D#20auLvs#20SPIRALS_4M cvar#20auLvs#20PRIMLIB esdfdn5#20auLvs#20ESDLIB esdfdp5#20auLvs#20ESDLIB esdgcn5#20auLvs#20ESDLIB esdgcp5#20auLvs#20ESDLIB esdpd12#20auLvs#20ESDLIB esdpd18#20auLvs#20ESDLIB esdpd26#20auLvs#20ESDLIB esdpd30#20auLvs#20ESDLIB lat2#20auLvs#20PRIMLIB nmos18t#20auLvs#20PRIMLIB nmos30m#20auLvs#20PRIMLIB nmos4#20auLvs#20PRIMLIB nmosh4#20auLvs#20PRIMLIB nmosm4#20auLvs#20PRIMLIB nmosmh4#20auLvs#20PRIMLIB nmosrf#20auLvs#20PRIMLIBRF pcapacitor#20auLvs#20analogLib pmos4#20auLvs#20PRIMLIB pmosm4#20auLvs#20PRIMLIB pmosrf#20auLvs#20PRIMLIBRF presistor#20auLvs#20analogLib probepad#20auLvs#20IOLIB_4M tsv80#20auLvs#20PRIMLIB_WIP
+
+
+
+schematic_path "lib_devs.cdl" cdl
+layout_path "lib_devs.cdl" cdl
+
+schematic_path "lib_gens.cdl" cdl
+layout_path "lib_gens.cdl" cdl
+
+lvs_spice yes -cull_primitive_subcircuits
+
+
+//Default check l/w for all mos
+lvs_property_initialize M [
+	property l , w
+	input_l = input_numeric_value ( l )
+	input_w = input_numeric_value ( w )
+	if ( is_missing ( input_l ) == 1 ) {
+		l = 0
+	} else {
+		l = input_l
+	}
+	if ( is_missing ( input_w ) == 1 ) {
+		w = 0
+	} else {
+		w = input_w
+	}
+]
+lvs_check_property M l l -tolerance 1
+lvs_check_property M w w -tolerance 1
+
+lvs_property_initialize MN [
+	property l , w
+	input_l = input_numeric_value ( l )
+	input_w = input_numeric_value ( w )
+	if ( is_missing ( input_l ) == 1 ) {
+		l = 0
+	} else {
+		l = input_l
+	}
+	if ( is_missing ( input_w ) == 1 ) {
+		w = 0
+	} else {
+		w = input_w
+	}
+]
+lvs_check_property MN l l -tolerance 1
+lvs_check_property MN w w -tolerance 1
+
+lvs_property_initialize MP [
+	property l , w
+	input_l = input_numeric_value ( l )
+	input_w = input_numeric_value ( w )
+	if ( is_missing ( input_l ) == 1 ) {
+		l = 0
+	} else {
+		l = input_l
+	}
+	if ( is_missing ( input_w ) == 1 ) {
+		w = 0
+	} else {
+		w = input_w
+	}
+]
+lvs_check_property MP l l -tolerance 1
+lvs_check_property MP w w -tolerance 1
+
+lvs_property_initialize MD [
+	property l , w
+	input_l = input_numeric_value ( l )
+	input_w = input_numeric_value ( w )
+	if ( is_missing ( input_l ) == 1 ) {
+		l = 0
+	} else {
+		l = input_l
+	}
+	if ( is_missing ( input_w ) == 1 ) {
+		w = 0
+	} else {
+		w = input_w
+	}
+]
+lvs_check_property MD l l -tolerance 1
+lvs_check_property MD w w -tolerance 1
+
+lvs_property_initialize ME [
+	property l , w
+	input_l = input_numeric_value ( l )
+	input_w = input_numeric_value ( w )
+	if ( is_missing ( input_l ) == 1 ) {
+		l = 0
+	} else {
+		l = input_l
+	}
+	if ( is_missing ( input_w ) == 1 ) {
+		w = 0
+	} else {
+		w = input_w
+	}
+]
+lvs_check_property ME l l -tolerance 1
+lvs_check_property ME w w -tolerance 1
+
+
+schematic_primary inv
+layout_primary inv
+
+layout_path "lib_cells.cdl" cdl
+
+schematic_path "vdbToRcx.sp" cdl
+layout_path "/home/saul/projects/AMS_35_V4_MINIMAL/ASSURA_LVS/inv/inv/extview.tmp" cdl
+
+lvs_spice no -slash_is_space
+lvs_reduce_split_gates no
+
+lvs_reduce no -parallel_bipolar
+lvs_reduce no -parallel_caps
+lvs_reduce no -series_caps
+lvs_reduce no -parallel_diodes
+lvs_reduce no -series_diodes
+lvs_reduce no -parallel_mos
+lvs_recognize_gates -none
+lvs_reduce no -series_mos
+lvs_reduce no -parallel_resistors
+lvs_reduce no -series_resistors
+lvs_filter_option X -device R -source_layout
+lvs_filter_option X -device C -source_layout
+lvs_filter_option X -device L -source_layout
+lvs_filter_option X -device D -source_layout
+lvs_spice yes -allow_floating_pins
+lvs_break_ambig_max -all
+lvs_filter_device C -source
+lvs_filter_device C -layout
+lvs_filter_device C(C) -source_layout
+lvs_filter_device R -short PLUS MINUS -source_layout
+lvs_filter_device L -short PLUS MINUS -source_layout
+lvs_truncate_nets_on_device "#" -layout
+
+lvs_compare_case yes
+layout_case_sensitive yes
+schematic_case_sensitive yes

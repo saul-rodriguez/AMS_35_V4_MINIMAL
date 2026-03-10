@@ -1,0 +1,82 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $
+          : sub-version  IC6.1.8-64b.500.36 
+Started at: 04-Mar-2026  06:28:31
+User Name : saul
+Host Name : edatools
+Directory : /home/saul/projects/AMS_35_V4_MINIMAL
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+
+                       Individual Cell Statistics - Basic Objects
+---------------------------------------------------------------------------------------------------------------------------------------
+Library/Cell/View               Instance Array   Polygon  Rect   Path   PathSeg   Text   TextDisplay   Line   Dot   Arc   Donut   Ellipse 
+---------------------------------------------------------------------------------------------------------------------------------------
+TECH_C35B4/ND_C/layout          0        0       0        7      0      0         0      0             0      0     0     0       0       
+PRIMLIB/nmos4/layout            0        0       0        5      8      0         2      0             0      0     0     0       0       
+TECH_C35B4/PD_C/layout          0        0       0        7      0      0         0      0             0      0     0     0       0       
+PRIMLIB/pmos4/layout            0        0       0        7      8      0         2      0             0      0     0     0       0       
+TECH_C35B4/P1_C/layout          0        0       0        3      0      0         0      0             0      0     0     0       0       
+INV/inv/layout_bk               2        0       0        6      0      8         4      0             0      0     0     0       0       
+---------------------------------------------------------------------------------------------------------------------------------------
+
+                       Individual Cell Statistics - Advanced Objects
+---------------------------------------------------------------------------------------------------------------------------------------
+Library/Cell/View               PRBdy    OtherBdy   AreaBlkg   LayerBlkg  AreaHalo   Row   Marker   CustVia   StdVia    CdsGenVia
+---------------------------------------------------------------------------------------------------------------------------------------
+TECH_C35B4/ND_C/layout          0        0          0          0          0          0     0        0         0         0        
+PRIMLIB/nmos4/layout            0        0          0          0          0          0     0        0         0         0        
+TECH_C35B4/PD_C/layout          0        0          0          0          0          0     0        0         0         0        
+PRIMLIB/pmos4/layout            0        0          0          0          0          0     0        0         0         0        
+TECH_C35B4/P1_C/layout          0        0          0          0          0          0     0        0         0         0        
+INV/inv/layout_bk               0        0          0          0          0          0     0        0         3         0        
+---------------------------------------------------------------------------------------------------------------------------------------
+
+                       Statistics of Layers 
+---------------------------------------------------------------------------------------------------------------------------------------
+Cadence         Cadence         Stream  Stream   
+Layer           Purpose         Layer   Datatype  Polygon  Rect     Path     Text     TextDisplay   Line Dot Arc Donut Ellipse Pathseg
+---------------------------------------------------------------------------------------------------------------------------------------
+MET1            drawing         35      0         0        8        4        0        0             0    0   0   0     0      5      
+PPLUS           drawing         24      0         0        2        0        0        0             0    0   0   0     0      0      
+PIN             metal1          61      2         0        0        0        4        0             0    0   0   0     0      0      
+POLY1           drawing         20      0         0        1        6        0        0             0    0   0   0     0      3      
+DIFF            drawing         10      0         0        6        6        0        0             0    0   0   0     0      0      
+NPLUS           drawing         23      0         0        2        0        0        0             0    0   0   0     0      0      
+text            drawing         61      0         0        0        0        4        0             0    0   0   0     0      0      
+NTUB            drawing         5       0         0        3        0        0        0             0    0   0   0     0      0      
+CONT            drawing         34      0         0        13       0        0        0             0    0   0   0     0      0      
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Summary of Objects Translated:
+	Scalar Instances:		2
+	Array Instances:		0
+	Polygons:			0
+	Paths:				16
+	Rectangles:			35
+	Lines:				0
+	Arcs:				0
+	Donuts:				0
+	Dots:				0
+	Ellipses:			0
+	Boundaries:			0
+	Area Blockages:			0
+	Layer Blockages:		0
+	Area Halos:			0
+	Markers:			0
+	Rows:				0
+	Standard Vias:			3
+	Custom Vias:			0
+	CdsGen Vias:			0
+	Pathsegs:			8
+	Text:				8
+	TextDisplay:		0
+	Cells:				6
+Design Libraries: 
+
+DEFINE PRIMLIB	/opt/pdk/ams/410/cds/HK_C35/PRIMLIB
+DEFINE TECH_C35B4	/opt/pdk/ams/410/cds/HK_C35/TECH_C35B4
+DEFINE INV	/home/saul/projects/AMS_35_V4_MINIMAL/INV

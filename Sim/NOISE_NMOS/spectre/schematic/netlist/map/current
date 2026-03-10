@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "NOISE_NMOS"
+  repList "spectre cmos_sch schematic"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/AMS_35_V4_MINIMAL/Sim/NOISE_NMOS/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "CHARACTERIZATION/NOISE_NMOS/schematic" "NOISE_NMOS" )
+ )
+( "NOISE_NMOS" "ihnl/cds0/map" )
+ )

@@ -1,0 +1,12 @@
+CADENCE IHNL11140
+$model
+INV/inv_tb/schematic INV/inv_tb/schematic/verilogams_schematic_veriloga_behavioral_functional_module_spectre_symbol/INV_inv_tb_config/1 inv_tb
+TEST_PDK/inv/schematic TEST_PDK/inv/schematic/verilogams_schematic_veriloga_behavioral_functional_module_spectre_symbol/INV_inv_tb_config/0 inv
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+VDD VDD
+temperature temperature
+$endparam

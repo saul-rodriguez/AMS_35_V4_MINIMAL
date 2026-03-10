@@ -1,0 +1,1277 @@
+generate netlist...
+*Warning*	Additional design variables have been found during netlisting.
+ 		A value is necessary for successful simulation.
+		To simulate, assign values to all design variables with 
+		the Variables->Edit... menu, and use "Netlist and Run".
+      ...successful.
+compose simulator input file...
+      ...successful.
+simulate...
+
+Spectre (R) Circuit Simulator
+Version 24.1.0.288.isr5 64bit -- 3 Apr 2025
+Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved
+        worldwide. Cadence and Spectre are registered trademarks of Cadence
+        Design Systems, Inc. All others are the property of their respective
+        holders.
+
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA
+        Security, Inc.
+
+
+User: saul   Host: edatools   HostID: 11AC0200   PID: 614038
+
+Memory  available: 58.8446 GB  physical: 67.1571 GB
+
+Linux   : Rocky Linux release 8.10 (Green Obsidian)
+CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3333.0] (  8 ),  1 [3718.4] (  9 ),  2 [800.0] ( 10 )
+                 3 [800.0] ( 11 ),  4 [1634.1] ( 12 ),  5 [800.0] ( 13 )
+                 6 [4204.8] ( 14 ),  7 [800.3] ( 15 )
+        
+System load averages (1min, 5min, 15min) : 2.5 %, 2.2 %, 1.7 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on edatools at 6:31:00 AM, Tue Mar 10, 2026 (process id:
+        614038).
+Current working directory:
+        /home/saul/projects/AMS_35_V4_MINIMAL/Sim/NOISE_NMOS/spectre/schematic/netlist
+
+Command line:
+    /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
+        input.scs +escchars +log ../psf/spectre.out -format psfbin  \
+        +rtsf -raw ../psf +aps +mt +lqtimeout 900 -maxw 5 -maxn 5  \
+        +param /opt/pdk/ams/410/spectre/ams_range.lmts -env ade  \
+        +adespetkn=adespe
+
+Licensing Information:
+[06:31:00.121682] Configured Lic search path (24.01-s002):
+        3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+
+
+Licensing Information:
+[06:31:00.304154] Periodic Lic check successful
+
+
+Reading file: 
+        /home/saul/projects/AMS_35_V4_MINIMAL/Sim/NOISE_NMOS/spectre/schematic/netlist/input.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/ams_range.lmts
+
+
+Warning from spectre during read of parameter soft limits file
+        `/opt/pdk/ams/410/spectre/ams_range.lmts', during circuit read-in.
+    WARNING (SPECTRE-8360): line 1511: `ac' is an undefined primitive device.
+    WARNING (SPECTRE-8360): line 1512: `ac' is an undefined primitive device.
+    WARNING (SPECTRE-8360): line 1513: `ac' is an undefined primitive device.
+    WARNING (SPECTRE-8360): line 1514: `ac' is an undefined primitive device.
+    WARNING (SPECTRE-8360): line 1515: `ac' is an undefined primitive device.
+        Further occurrences of this warning will be suppressed.
+
+
+Reading file: 
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/processOption.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/process.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/soac.va
+
+
+Warning from spectre during AHDL read-in.
+    WARNING (VACOMP-2435): The environment variable CDS_AHDLCMI_ENABLE is no
+        longer supported. Therefore, the simulator will use the default
+        compiled C code flow.
+
+
+Reading link: 
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file: 
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading link: 
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+
+Reading file: 
+        /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/processOption/C35B4C3.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cmos53.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/res.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/cap.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/bip.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/ind.scs
+
+Reading file:  /opt/pdk/ams/410/spectre/c35/soac/esddiode.scs
+
+Time for NDB Parsing: CPU = 63.156 ms, elapsed = 92.2718 ms.
+
+Time accumulated: CPU = 118.056 ms, elapsed = 92.273 ms.
+
+Peak resident memory used = 168 Mbytes.
+
+
+
+Existing shared object for module modn_ahdl is up to date.
+
+Installed compiled interface for modn_ahdl.
+
+Time for Elaboration: CPU = 11.33 ms, elapsed = 11.265 ms.
+Time accumulated: CPU = 129.443 ms, elapsed = 103.595 ms.
+Peak resident memory used = 179 Mbytes.
+
+
+
+
+Notice from spectre during hierarchy flattening.
+
+    The value 'psf' specified for the 'checklimitdest' option will no longer be
+        supported in future releases. Use 'spectre -h' to see other recommended
+        values for the 'checklimitdest' option.
+
+
+
+
+        *****************************************************************************************
+* 
+* INFO: AMS_processOption = C35B4C3
+* 
+* INFO: Valid Modules  PIP VG5 HIRES
+* 
+
+        *****************************************************************************************
+
+
+
+Notice from spectre during hierarchy flattening.
+    C2: `c' has the unusually large value of 1 F.
+
+    C1: `c' has the unusually large value of 1 F.
+
+    C0: `c' has the unusually large value of 1 F.
+
+
+
+
+Time for EDB Visiting: CPU = 872 us, elapsed = 873.089 us.
+
+Time accumulated: CPU = 130.366 ms, elapsed = 104.518 ms.
+
+Peak resident memory used = 181 Mbytes.
+
+
+
+
+Warning from spectre during initial setup.
+    WARNING (SPECTRE-16460): SOAC_cvarm_vspsub:Specified subcircuit master
+        `cvarm' was not found.
+
+    WARNING (SPECTRE-16462): SOAC_cvarm_vspsub:Error in specification of
+        subcircuit master. Assert is ignored.
+
+    WARNING (SPECTRE-16460): SOAC_cvarm_vbs:Specified subcircuit master `cvarm'
+        was not found.
+
+    WARNING (SPECTRE-16462): SOAC_cvarm_vbs:Error in specification of
+        subcircuit master. Assert is ignored.
+
+    WARNING (SPECTRE-16460): SOAC_cvarm_vgb:Specified subcircuit master `cvarm'
+        was not found.
+
+    WARNING (SPECTRE-16462): SOAC_cvarm_vgb:Error in specification of
+        subcircuit master. Assert is ignored.
+
+    WARNING (SPECTRE-16460): SOAC_cvart_vspsub:Specified subcircuit master
+        `cvart' was not found.
+
+    WARNING (SPECTRE-16462): SOAC_cvart_vspsub:Error in specification of
+        subcircuit master. Assert is ignored.
+
+    WARNING (SPECTRE-16460): SOAC_cvart_vbs:Specified subcircuit master `cvart'
+        was not found.
+
+        Further occurrences of this warning will be suppressed.
+
+    WARNING (SPECTRE-16462): SOAC_cvart_vbs:Error in specification of
+        subcircuit master. Assert is ignored.
+        Further occurrences of this warning will be suppressed.
+
+Notice from spectre during topology check.
+    Only one connection to node `MN0.psub!'.
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+
+Netlist title:
+        // Generated for: spectre
+
+
+
+Global user options:
+
+         psfversion = 1.4.0
+
+            vabstol = 1e-06
+
+            iabstol = 1e-12
+
+               temp = 27
+
+           homotopy = 5
+
+              limit = delta
+
+         compatible = spice2
+
+               gmin = 1e-12
+
+             rforce = 1
+
+           maxnotes = 5
+
+           maxwarns = 5
+
+             digits = 5
+
+               cols = 80
+
+             pivrel = 0.001
+           sensfile = ../psf/sens.output
+
+     checklimitdest = psf
+
+     enable_pre_ver = yes
+
+      ignorezerovar = yes
+
+               save = allpub
+
+             reltol = 0.0001
+
+               tnom = 27
+
+             scalem = 1
+
+              scale = 1
+
+
+Scoped user options:
+
+
+Circuit inventory:
+
+              nodes 8
+
+            bsim3v3 1     
+
+          capacitor 3     
+
+             iprobe 1     
+
+            isource 1     
+
+          modn_ahdl 1     
+
+           resistor 2     
+
+               vcvs 1     
+
+            vsource 2     
+
+
+Analysis and control statement inventory:
+
+                 dc 1     
+
+               info 7     
+
+              noise 1     
+
+
+Output statements:
+
+             .probe 0     
+
+           .measure 0     
+
+               save 0     
+
+
+Design checks inventory:
+
+          paramtest 2     
+
+             assert 175   
+
+
+
+
+Notice from spectre during initial setup.
+    APS enabled.
+
+    C0: `ceff' has the unusually large value of 1 F.
+    C1: `ceff' has the unusually large value of 1 F.
+
+        Further occurrences of this notice will be suppressed (except in log
+        file).
+
+    1 notice suppressed.
+
+    72 warnings suppressed.
+
+
+Time for parsing: CPU = 4.215 ms, elapsed = 193.632 ms.
+
+Time accumulated: CPU = 134.617 ms, elapsed = 298.185 ms.
+
+Peak resident memory used = 188 Mbytes.
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider
+        adding +mt=1 on command line.
+
+~~~~~~~~~~~~~~~~~~~~~~
+
+
+******************
+DC Analysis `dcOp'
+******************
+
+
+Notice from spectre during DC analysis `dcOp'.
+
+    No checklimit analysis defined for asserts. A default checklimit analysis
+        'SpectreChecklimitAnal' has been created with all asserts enabled.
+
+
+
+Opening the PSF file ../psf/dcOp.dc ...
+
+Important parameter values:
+
+    reltol = 100e-06
+
+    abstol(V) = 1 uV
+
+    abstol(I) = 1 pA
+
+    temp = 27 C
+
+    tnom = 27 C
+
+    tempeffects = all
+
+    gmindc = 1 pS
+
+    rabsshort = 1 mOhm
+
+
+Notice from spectre during DC analysis `dcOp'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is
+        recommended for possible improvement of convergence.
+
+
+
+Maximum value achieved for any signal of each quantity: 
+
+V: V(net2) = 1.501 V
+
+I: I(E0:p) = 585.1e-21 A
+
+
+Warning from spectre during check, during DC analysis `dcOp'.
+
+    WARNING (CMI-2943): Parameter checks have been ignored because the valid
+        value for parameter 'trise' could not be found in 'C0'.
+
+    WARNING (CMI-2943): Parameter checks have been ignored because the valid
+        value for parameter 'trise' could not be found in 'C1'.
+
+    WARNING (CMI-2943): Parameter checks have been ignored because the valid
+        value for parameter 'trise' could not be found in 'C2'.
+
+    WARNING (CMI-2943): Parameter checks have been ignored because the valid
+        value for parameter 'trise' could not be found in 'R0'.
+
+    WARNING (CMI-2943): Parameter checks have been ignored because the valid
+        value for parameter 'trise' could not be found in 'R1'.
+        Further occurrences of this warning will be suppressed.
+
+
+Convergence achieved in 7 iterations.
+
+DC simulation time: CPU = 31.213 ms, elapsed = 43.2291 ms.
+
+Total time required for dc analysis `dcOp': CPU = 31.263 ms, elapsed = 43.2751
+        ms, util. = 72.2%.
+
+Time accumulated: CPU = 172.919 ms, elapsed = 353.95 ms.
+
+Peak resident memory used = 194 Mbytes.
+
+
+
+dcOpInfo: writing operating point information to rawfile.
+
+
+Opening the PSF file ../psf/dcOpInfo.info ...
+
+
+**************************************************
+Noise Analysis `noise': freq = (10 mHz -> 100 GHz)
+**************************************************
+
+
+Notice from spectre during Noise analysis `noise'.
+    Operating points will not be recomputed: the circuit and conditions were
+        not changed since previous analysis.
+
+
+
+Opening the PSF file ../psf/noise.noise ...
+
+    noise: freq = 21.54 mHz   (2.56 %), step = 1.592 mHz    (256 m%)
+
+    noise: freq = 23.26 mHz   (2.82 %), step = 1.719 mHz    (256 m%)
+
+    noise: freq = 25.12 mHz   (3.08 %), step = 1.856 mHz    (256 m%)
+
+    noise: freq = 27.12 mHz   (3.33 %), step = 2.004 mHz    (256 m%)
+
+    noise: freq = 29.29 mHz   (3.59 %), step = 2.164 mHz    (256 m%)
+
+    noise: freq = 31.62 mHz   (3.85 %), step = 2.336 mHz    (256 m%)
+
+    noise: freq = 34.15 mHz    (4.1 %), step = 2.523 mHz    (256 m%)
+
+    noise: freq = 36.87 mHz   (4.36 %), step = 2.724 mHz    (256 m%)
+
+    noise: freq = 39.81 mHz   (4.62 %), step = 2.941 mHz    (256 m%)
+
+    noise: freq = 42.99 mHz   (4.87 %), step = 3.176 mHz    (256 m%)
+
+    noise: freq = 46.42 mHz   (5.13 %), step = 3.429 mHz    (256 m%)
+
+    noise: freq = 50.12 mHz   (5.38 %), step = 3.703 mHz    (256 m%)
+
+    noise: freq = 54.12 mHz   (5.64 %), step = 3.998 mHz    (256 m%)
+
+    noise: freq = 58.43 mHz    (5.9 %), step = 4.317 mHz    (256 m%)
+
+    noise: freq = 63.1 mHz    (6.15 %), step = 4.662 mHz    (256 m%)
+
+    noise: freq = 68.13 mHz   (6.41 %), step = 5.033 mHz    (256 m%)
+
+    noise: freq = 73.56 mHz   (6.67 %), step = 5.435 mHz    (256 m%)
+
+    noise: freq = 79.43 mHz   (6.92 %), step = 5.869 mHz    (256 m%)
+
+    noise: freq = 85.77 mHz   (7.18 %), step = 6.337 mHz    (256 m%)
+
+    noise: freq = 92.61 mHz   (7.44 %), step = 6.842 mHz    (256 m%)
+
+    noise: freq = 100 mHz     (7.69 %), step = 7.388 mHz    (256 m%)
+
+    noise: freq = 108 mHz     (7.95 %), step = 7.978 mHz    (256 m%)
+
+    noise: freq = 116.6 mHz   (8.21 %), step = 8.614 mHz    (256 m%)
+
+    noise: freq = 125.9 mHz   (8.46 %), step = 9.301 mHz    (256 m%)
+
+    noise: freq = 135.9 mHz   (8.72 %), step = 10.04 mHz    (256 m%)
+
+    noise: freq = 146.8 mHz   (8.97 %), step = 10.84 mHz    (256 m%)
+
+    noise: freq = 158.5 mHz   (9.23 %), step = 11.71 mHz    (256 m%)
+
+    noise: freq = 171.1 mHz   (9.49 %), step = 12.64 mHz    (256 m%)
+
+    noise: freq = 184.8 mHz   (9.74 %), step = 13.65 mHz    (256 m%)
+
+    noise: freq = 199.5 mHz     (10 %), step = 14.74 mHz    (256 m%)
+
+    noise: freq = 215.4 mHz   (10.3 %), step = 15.92 mHz    (256 m%)
+
+    noise: freq = 232.6 mHz   (10.5 %), step = 17.19 mHz    (256 m%)
+
+    noise: freq = 251.2 mHz   (10.8 %), step = 18.56 mHz    (256 m%)
+
+    noise: freq = 271.2 mHz     (11 %), step = 20.04 mHz    (256 m%)
+
+    noise: freq = 292.9 mHz   (11.3 %), step = 21.64 mHz    (256 m%)
+
+    noise: freq = 316.2 mHz   (11.5 %), step = 23.36 mHz    (256 m%)
+
+    noise: freq = 341.5 mHz   (11.8 %), step = 25.23 mHz    (256 m%)
+
+    noise: freq = 368.7 mHz   (12.1 %), step = 27.24 mHz    (256 m%)
+
+    noise: freq = 398.1 mHz   (12.3 %), step = 29.41 mHz    (256 m%)
+
+    noise: freq = 429.9 mHz   (12.6 %), step = 31.76 mHz    (256 m%)
+
+    noise: freq = 464.2 mHz   (12.8 %), step = 34.29 mHz    (256 m%)
+
+    noise: freq = 501.2 mHz   (13.1 %), step = 37.03 mHz    (256 m%)
+
+    noise: freq = 541.2 mHz   (13.3 %), step = 39.98 mHz    (256 m%)
+
+    noise: freq = 584.3 mHz   (13.6 %), step = 43.17 mHz    (256 m%)
+
+    noise: freq = 631 mHz     (13.8 %), step = 46.62 mHz    (256 m%)
+
+    noise: freq = 681.3 mHz   (14.1 %), step = 50.33 mHz    (256 m%)
+
+    noise: freq = 735.6 mHz   (14.4 %), step = 54.35 mHz    (256 m%)
+
+    noise: freq = 794.3 mHz   (14.6 %), step = 58.69 mHz    (256 m%)
+
+    noise: freq = 857.7 mHz   (14.9 %), step = 63.37 mHz    (256 m%)
+
+    noise: freq = 926.1 mHz   (15.1 %), step = 68.42 mHz    (256 m%)
+
+    noise: freq = 1 Hz        (15.4 %), step = 73.88 mHz    (256 m%)
+
+    noise: freq = 1.08 Hz     (15.6 %), step = 79.78 mHz    (256 m%)
+
+    noise: freq = 1.166 Hz    (15.9 %), step = 86.14 mHz    (256 m%)
+
+    noise: freq = 1.259 Hz    (16.2 %), step = 93.01 mHz    (256 m%)
+
+    noise: freq = 1.359 Hz    (16.4 %), step = 100.4 mHz    (256 m%)
+
+    noise: freq = 1.468 Hz    (16.7 %), step = 108.4 mHz    (256 m%)
+
+    noise: freq = 1.585 Hz    (16.9 %), step = 117.1 mHz    (256 m%)
+
+    noise: freq = 1.711 Hz    (17.2 %), step = 126.4 mHz    (256 m%)
+
+    noise: freq = 1.848 Hz    (17.4 %), step = 136.5 mHz    (256 m%)
+
+    noise: freq = 1.995 Hz    (17.7 %), step = 147.4 mHz    (256 m%)
+
+    noise: freq = 2.154 Hz    (17.9 %), step = 159.2 mHz    (256 m%)
+
+    noise: freq = 2.326 Hz    (18.2 %), step = 171.9 mHz    (256 m%)
+
+    noise: freq = 2.512 Hz    (18.5 %), step = 185.6 mHz    (256 m%)
+
+    noise: freq = 2.712 Hz    (18.7 %), step = 200.4 mHz    (256 m%)
+
+    noise: freq = 2.929 Hz      (19 %), step = 216.4 mHz    (256 m%)
+
+    noise: freq = 3.162 Hz    (19.2 %), step = 233.6 mHz    (256 m%)
+
+    noise: freq = 3.415 Hz    (19.5 %), step = 252.3 mHz    (256 m%)
+
+    noise: freq = 3.687 Hz    (19.7 %), step = 272.4 mHz    (256 m%)
+
+    noise: freq = 3.981 Hz      (20 %), step = 294.1 mHz    (256 m%)
+
+    noise: freq = 4.299 Hz    (20.3 %), step = 317.6 mHz    (256 m%)
+
+    noise: freq = 4.642 Hz    (20.5 %), step = 342.9 mHz    (256 m%)
+
+    noise: freq = 5.012 Hz    (20.8 %), step = 370.3 mHz    (256 m%)
+
+    noise: freq = 5.412 Hz      (21 %), step = 399.8 mHz    (256 m%)
+
+    noise: freq = 5.843 Hz    (21.3 %), step = 431.7 mHz    (256 m%)
+
+    noise: freq = 6.31 Hz     (21.5 %), step = 466.2 mHz    (256 m%)
+
+    noise: freq = 6.813 Hz    (21.8 %), step = 503.3 mHz    (256 m%)
+
+    noise: freq = 7.356 Hz    (22.1 %), step = 543.5 mHz    (256 m%)
+
+    noise: freq = 7.943 Hz    (22.3 %), step = 586.9 mHz    (256 m%)
+
+    noise: freq = 8.577 Hz    (22.6 %), step = 633.7 mHz    (256 m%)
+
+    noise: freq = 9.261 Hz    (22.8 %), step = 684.2 mHz    (256 m%)
+
+    noise: freq = 10 Hz       (23.1 %), step = 738.8 mHz    (256 m%)
+
+    noise: freq = 10.8 Hz     (23.3 %), step = 797.8 mHz    (256 m%)
+
+    noise: freq = 11.66 Hz    (23.6 %), step = 861.4 mHz    (256 m%)
+
+    noise: freq = 12.59 Hz    (23.8 %), step = 930.1 mHz    (256 m%)
+
+    noise: freq = 13.59 Hz    (24.1 %), step = 1.004 Hz     (256 m%)
+
+    noise: freq = 14.68 Hz    (24.4 %), step = 1.084 Hz     (256 m%)
+
+    noise: freq = 15.85 Hz    (24.6 %), step = 1.171 Hz     (256 m%)
+
+    noise: freq = 17.11 Hz    (24.9 %), step = 1.264 Hz     (256 m%)
+
+    noise: freq = 18.48 Hz    (25.1 %), step = 1.365 Hz     (256 m%)
+
+    noise: freq = 19.95 Hz    (25.4 %), step = 1.474 Hz     (256 m%)
+
+    noise: freq = 21.54 Hz    (25.6 %), step = 1.592 Hz     (256 m%)
+
+    noise: freq = 23.26 Hz    (25.9 %), step = 1.719 Hz     (256 m%)
+
+    noise: freq = 25.12 Hz    (26.2 %), step = 1.856 Hz     (256 m%)
+
+    noise: freq = 27.12 Hz    (26.4 %), step = 2.004 Hz     (256 m%)
+
+    noise: freq = 29.29 Hz    (26.7 %), step = 2.164 Hz     (256 m%)
+
+    noise: freq = 31.62 Hz    (26.9 %), step = 2.336 Hz     (256 m%)
+
+    noise: freq = 34.15 Hz    (27.2 %), step = 2.523 Hz     (256 m%)
+
+    noise: freq = 36.87 Hz    (27.4 %), step = 2.724 Hz     (256 m%)
+
+    noise: freq = 39.81 Hz    (27.7 %), step = 2.941 Hz     (256 m%)
+
+    noise: freq = 42.99 Hz    (27.9 %), step = 3.176 Hz     (256 m%)
+
+    noise: freq = 46.42 Hz    (28.2 %), step = 3.429 Hz     (256 m%)
+
+    noise: freq = 50.12 Hz    (28.5 %), step = 3.703 Hz     (256 m%)
+
+    noise: freq = 54.12 Hz    (28.7 %), step = 3.998 Hz     (256 m%)
+
+    noise: freq = 58.43 Hz      (29 %), step = 4.317 Hz     (256 m%)
+
+    noise: freq = 63.1 Hz     (29.2 %), step = 4.662 Hz     (256 m%)
+
+    noise: freq = 68.13 Hz    (29.5 %), step = 5.033 Hz     (256 m%)
+
+    noise: freq = 73.56 Hz    (29.7 %), step = 5.435 Hz     (256 m%)
+
+    noise: freq = 79.43 Hz      (30 %), step = 5.869 Hz     (256 m%)
+
+    noise: freq = 85.77 Hz    (30.3 %), step = 6.337 Hz     (256 m%)
+
+    noise: freq = 92.61 Hz    (30.5 %), step = 6.842 Hz     (256 m%)
+
+    noise: freq = 100 Hz      (30.8 %), step = 7.388 Hz     (256 m%)
+
+    noise: freq = 108 Hz        (31 %), step = 7.978 Hz     (256 m%)
+
+    noise: freq = 116.6 Hz    (31.3 %), step = 8.614 Hz     (256 m%)
+
+    noise: freq = 125.9 Hz    (31.5 %), step = 9.301 Hz     (256 m%)
+
+    noise: freq = 135.9 Hz    (31.8 %), step = 10.04 Hz     (256 m%)
+
+    noise: freq = 146.8 Hz    (32.1 %), step = 10.84 Hz     (256 m%)
+
+    noise: freq = 158.5 Hz    (32.3 %), step = 11.71 Hz     (256 m%)
+
+    noise: freq = 171.1 Hz    (32.6 %), step = 12.64 Hz     (256 m%)
+
+    noise: freq = 184.8 Hz    (32.8 %), step = 13.65 Hz     (256 m%)
+
+    noise: freq = 199.5 Hz    (33.1 %), step = 14.74 Hz     (256 m%)
+
+    noise: freq = 215.4 Hz    (33.3 %), step = 15.92 Hz     (256 m%)
+
+    noise: freq = 232.6 Hz    (33.6 %), step = 17.19 Hz     (256 m%)
+
+    noise: freq = 251.2 Hz    (33.8 %), step = 18.56 Hz     (256 m%)
+
+    noise: freq = 271.2 Hz    (34.1 %), step = 20.04 Hz     (256 m%)
+
+    noise: freq = 292.9 Hz    (34.4 %), step = 21.64 Hz     (256 m%)
+
+    noise: freq = 316.2 Hz    (34.6 %), step = 23.36 Hz     (256 m%)
+
+    noise: freq = 341.5 Hz    (34.9 %), step = 25.23 Hz     (256 m%)
+
+    noise: freq = 368.7 Hz    (35.1 %), step = 27.24 Hz     (256 m%)
+
+    noise: freq = 398.1 Hz    (35.4 %), step = 29.41 Hz     (256 m%)
+
+    noise: freq = 429.9 Hz    (35.6 %), step = 31.76 Hz     (256 m%)
+
+    noise: freq = 464.2 Hz    (35.9 %), step = 34.29 Hz     (256 m%)
+
+    noise: freq = 501.2 Hz    (36.2 %), step = 37.03 Hz     (256 m%)
+
+    noise: freq = 541.2 Hz    (36.4 %), step = 39.98 Hz     (256 m%)
+
+    noise: freq = 584.3 Hz    (36.7 %), step = 43.17 Hz     (256 m%)
+
+    noise: freq = 631 Hz      (36.9 %), step = 46.62 Hz     (256 m%)
+
+    noise: freq = 681.3 Hz    (37.2 %), step = 50.33 Hz     (256 m%)
+
+    noise: freq = 735.6 Hz    (37.4 %), step = 54.35 Hz     (256 m%)
+
+    noise: freq = 794.3 Hz    (37.7 %), step = 58.69 Hz     (256 m%)
+
+    noise: freq = 857.7 Hz    (37.9 %), step = 63.37 Hz     (256 m%)
+
+    noise: freq = 926.1 Hz    (38.2 %), step = 68.42 Hz     (256 m%)
+
+    noise: freq = 1 kHz       (38.5 %), step = 73.88 Hz     (256 m%)
+
+    noise: freq = 1.08 kHz    (38.7 %), step = 79.78 Hz     (256 m%)
+
+    noise: freq = 1.166 kHz     (39 %), step = 86.14 Hz     (256 m%)
+
+    noise: freq = 1.259 kHz   (39.2 %), step = 93.01 Hz     (256 m%)
+
+    noise: freq = 1.359 kHz   (39.5 %), step = 100.4 Hz     (256 m%)
+
+    noise: freq = 1.468 kHz   (39.7 %), step = 108.4 Hz     (256 m%)
+
+    noise: freq = 1.585 kHz     (40 %), step = 117.1 Hz     (256 m%)
+
+    noise: freq = 1.711 kHz   (40.3 %), step = 126.4 Hz     (256 m%)
+
+    noise: freq = 1.848 kHz   (40.5 %), step = 136.5 Hz     (256 m%)
+
+    noise: freq = 1.995 kHz   (40.8 %), step = 147.4 Hz     (256 m%)
+
+    noise: freq = 2.154 kHz     (41 %), step = 159.2 Hz     (256 m%)
+
+    noise: freq = 2.326 kHz   (41.3 %), step = 171.9 Hz     (256 m%)
+
+    noise: freq = 2.512 kHz   (41.5 %), step = 185.6 Hz     (256 m%)
+
+    noise: freq = 2.712 kHz   (41.8 %), step = 200.4 Hz     (256 m%)
+
+    noise: freq = 2.929 kHz   (42.1 %), step = 216.4 Hz     (256 m%)
+
+    noise: freq = 3.162 kHz   (42.3 %), step = 233.6 Hz     (256 m%)
+
+    noise: freq = 3.415 kHz   (42.6 %), step = 252.3 Hz     (256 m%)
+
+    noise: freq = 3.687 kHz   (42.8 %), step = 272.4 Hz     (256 m%)
+
+    noise: freq = 3.981 kHz   (43.1 %), step = 294.1 Hz     (256 m%)
+
+    noise: freq = 4.299 kHz   (43.3 %), step = 317.6 Hz     (256 m%)
+
+    noise: freq = 4.642 kHz   (43.6 %), step = 342.9 Hz     (256 m%)
+
+    noise: freq = 5.012 kHz   (43.8 %), step = 370.3 Hz     (256 m%)
+
+    noise: freq = 5.412 kHz   (44.1 %), step = 399.8 Hz     (256 m%)
+
+    noise: freq = 5.843 kHz   (44.4 %), step = 431.7 Hz     (256 m%)
+
+    noise: freq = 6.31 kHz    (44.6 %), step = 466.2 Hz     (256 m%)
+
+    noise: freq = 6.813 kHz   (44.9 %), step = 503.3 Hz     (256 m%)
+
+    noise: freq = 7.356 kHz   (45.1 %), step = 543.5 Hz     (256 m%)
+
+    noise: freq = 7.943 kHz   (45.4 %), step = 586.9 Hz     (256 m%)
+
+    noise: freq = 8.577 kHz   (45.6 %), step = 633.7 Hz     (256 m%)
+
+    noise: freq = 9.261 kHz   (45.9 %), step = 684.2 Hz     (256 m%)
+
+    noise: freq = 10 kHz      (46.2 %), step = 738.8 Hz     (256 m%)
+
+    noise: freq = 10.8 kHz    (46.4 %), step = 797.8 Hz     (256 m%)
+
+    noise: freq = 11.66 kHz   (46.7 %), step = 861.4 Hz     (256 m%)
+
+    noise: freq = 12.59 kHz   (46.9 %), step = 930.1 Hz     (256 m%)
+
+    noise: freq = 13.59 kHz   (47.2 %), step = 1.004 kHz    (256 m%)
+
+    noise: freq = 14.68 kHz   (47.4 %), step = 1.084 kHz    (256 m%)
+
+    noise: freq = 15.85 kHz   (47.7 %), step = 1.171 kHz    (256 m%)
+
+    noise: freq = 17.11 kHz   (47.9 %), step = 1.264 kHz    (256 m%)
+
+    noise: freq = 18.48 kHz   (48.2 %), step = 1.365 kHz    (256 m%)
+
+    noise: freq = 19.95 kHz   (48.5 %), step = 1.474 kHz    (256 m%)
+
+    noise: freq = 21.54 kHz   (48.7 %), step = 1.592 kHz    (256 m%)
+
+    noise: freq = 23.26 kHz     (49 %), step = 1.719 kHz    (256 m%)
+
+    noise: freq = 25.12 kHz   (49.2 %), step = 1.856 kHz    (256 m%)
+
+    noise: freq = 27.12 kHz   (49.5 %), step = 2.004 kHz    (256 m%)
+
+    noise: freq = 29.29 kHz   (49.7 %), step = 2.164 kHz    (256 m%)
+
+    noise: freq = 31.62 kHz     (50 %), step = 2.336 kHz    (256 m%)
+
+    noise: freq = 34.15 kHz   (50.3 %), step = 2.523 kHz    (256 m%)
+
+    noise: freq = 36.87 kHz   (50.5 %), step = 2.724 kHz    (256 m%)
+
+    noise: freq = 39.81 kHz   (50.8 %), step = 2.941 kHz    (256 m%)
+
+    noise: freq = 42.99 kHz     (51 %), step = 3.176 kHz    (256 m%)
+
+    noise: freq = 46.42 kHz   (51.3 %), step = 3.429 kHz    (256 m%)
+
+    noise: freq = 50.12 kHz   (51.5 %), step = 3.703 kHz    (256 m%)
+
+    noise: freq = 54.12 kHz   (51.8 %), step = 3.998 kHz    (256 m%)
+
+    noise: freq = 58.43 kHz   (52.1 %), step = 4.317 kHz    (256 m%)
+
+    noise: freq = 63.1 kHz    (52.3 %), step = 4.662 kHz    (256 m%)
+
+    noise: freq = 68.13 kHz   (52.6 %), step = 5.033 kHz    (256 m%)
+
+    noise: freq = 73.56 kHz   (52.8 %), step = 5.435 kHz    (256 m%)
+
+    noise: freq = 79.43 kHz   (53.1 %), step = 5.869 kHz    (256 m%)
+
+    noise: freq = 85.77 kHz   (53.3 %), step = 6.337 kHz    (256 m%)
+
+    noise: freq = 92.61 kHz   (53.6 %), step = 6.842 kHz    (256 m%)
+
+    noise: freq = 100 kHz     (53.8 %), step = 7.388 kHz    (256 m%)
+
+    noise: freq = 108 kHz     (54.1 %), step = 7.978 kHz    (256 m%)
+
+    noise: freq = 116.6 kHz   (54.4 %), step = 8.614 kHz    (256 m%)
+
+    noise: freq = 125.9 kHz   (54.6 %), step = 9.301 kHz    (256 m%)
+
+    noise: freq = 135.9 kHz   (54.9 %), step = 10.04 kHz    (256 m%)
+
+    noise: freq = 146.8 kHz   (55.1 %), step = 10.84 kHz    (256 m%)
+
+    noise: freq = 158.5 kHz   (55.4 %), step = 11.71 kHz    (256 m%)
+
+    noise: freq = 171.1 kHz   (55.6 %), step = 12.64 kHz    (256 m%)
+
+    noise: freq = 184.8 kHz   (55.9 %), step = 13.65 kHz    (256 m%)
+
+    noise: freq = 199.5 kHz   (56.2 %), step = 14.74 kHz    (256 m%)
+
+    noise: freq = 215.4 kHz   (56.4 %), step = 15.92 kHz    (256 m%)
+
+    noise: freq = 232.6 kHz   (56.7 %), step = 17.19 kHz    (256 m%)
+
+    noise: freq = 251.2 kHz   (56.9 %), step = 18.56 kHz    (256 m%)
+
+    noise: freq = 271.2 kHz   (57.2 %), step = 20.04 kHz    (256 m%)
+
+    noise: freq = 292.9 kHz   (57.4 %), step = 21.64 kHz    (256 m%)
+
+    noise: freq = 316.2 kHz   (57.7 %), step = 23.36 kHz    (256 m%)
+
+    noise: freq = 341.5 kHz   (57.9 %), step = 25.23 kHz    (256 m%)
+
+    noise: freq = 368.7 kHz   (58.2 %), step = 27.24 kHz    (256 m%)
+
+    noise: freq = 398.1 kHz   (58.5 %), step = 29.41 kHz    (256 m%)
+
+    noise: freq = 429.9 kHz   (58.7 %), step = 31.76 kHz    (256 m%)
+
+    noise: freq = 464.2 kHz     (59 %), step = 34.29 kHz    (256 m%)
+
+    noise: freq = 501.2 kHz   (59.2 %), step = 37.03 kHz    (256 m%)
+
+    noise: freq = 541.2 kHz   (59.5 %), step = 39.98 kHz    (256 m%)
+
+    noise: freq = 584.3 kHz   (59.7 %), step = 43.17 kHz    (256 m%)
+
+    noise: freq = 631 kHz       (60 %), step = 46.62 kHz    (256 m%)
+
+    noise: freq = 681.3 kHz   (60.3 %), step = 50.33 kHz    (256 m%)
+
+    noise: freq = 735.6 kHz   (60.5 %), step = 54.35 kHz    (256 m%)
+
+    noise: freq = 794.3 kHz   (60.8 %), step = 58.69 kHz    (256 m%)
+
+    noise: freq = 857.7 kHz     (61 %), step = 63.37 kHz    (256 m%)
+
+    noise: freq = 926.1 kHz   (61.3 %), step = 68.42 kHz    (256 m%)
+
+    noise: freq = 1 MHz       (61.5 %), step = 73.88 kHz    (256 m%)
+
+    noise: freq = 1.08 MHz    (61.8 %), step = 79.78 kHz    (256 m%)
+
+    noise: freq = 1.166 MHz   (62.1 %), step = 86.14 kHz    (256 m%)
+
+    noise: freq = 1.259 MHz   (62.3 %), step = 93.01 kHz    (256 m%)
+
+    noise: freq = 1.359 MHz   (62.6 %), step = 100.4 kHz    (256 m%)
+
+    noise: freq = 1.468 MHz   (62.8 %), step = 108.4 kHz    (256 m%)
+
+    noise: freq = 1.585 MHz   (63.1 %), step = 117.1 kHz    (256 m%)
+
+    noise: freq = 1.711 MHz   (63.3 %), step = 126.4 kHz    (256 m%)
+
+    noise: freq = 1.848 MHz   (63.6 %), step = 136.5 kHz    (256 m%)
+
+    noise: freq = 1.995 MHz   (63.8 %), step = 147.4 kHz    (256 m%)
+
+    noise: freq = 2.154 MHz   (64.1 %), step = 159.2 kHz    (256 m%)
+
+    noise: freq = 2.326 MHz   (64.4 %), step = 171.9 kHz    (256 m%)
+
+    noise: freq = 2.512 MHz   (64.6 %), step = 185.6 kHz    (256 m%)
+
+    noise: freq = 2.712 MHz   (64.9 %), step = 200.4 kHz    (256 m%)
+
+    noise: freq = 2.929 MHz   (65.1 %), step = 216.4 kHz    (256 m%)
+
+    noise: freq = 3.162 MHz   (65.4 %), step = 233.6 kHz    (256 m%)
+
+    noise: freq = 3.415 MHz   (65.6 %), step = 252.3 kHz    (256 m%)
+
+    noise: freq = 3.687 MHz   (65.9 %), step = 272.4 kHz    (256 m%)
+
+    noise: freq = 3.981 MHz   (66.2 %), step = 294.1 kHz    (256 m%)
+
+    noise: freq = 4.299 MHz   (66.4 %), step = 317.6 kHz    (256 m%)
+
+    noise: freq = 4.642 MHz   (66.7 %), step = 342.9 kHz    (256 m%)
+
+    noise: freq = 5.012 MHz   (66.9 %), step = 370.3 kHz    (256 m%)
+
+    noise: freq = 5.412 MHz   (67.2 %), step = 399.8 kHz    (256 m%)
+
+    noise: freq = 5.843 MHz   (67.4 %), step = 431.7 kHz    (256 m%)
+
+    noise: freq = 6.31 MHz    (67.7 %), step = 466.2 kHz    (256 m%)
+
+    noise: freq = 6.813 MHz   (67.9 %), step = 503.3 kHz    (256 m%)
+
+    noise: freq = 7.356 MHz   (68.2 %), step = 543.5 kHz    (256 m%)
+
+    noise: freq = 7.943 MHz   (68.5 %), step = 586.9 kHz    (256 m%)
+
+    noise: freq = 8.577 MHz   (68.7 %), step = 633.7 kHz    (256 m%)
+
+    noise: freq = 9.261 MHz     (69 %), step = 684.2 kHz    (256 m%)
+
+    noise: freq = 10 MHz      (69.2 %), step = 738.8 kHz    (256 m%)
+
+    noise: freq = 10.8 MHz    (69.5 %), step = 797.8 kHz    (256 m%)
+
+    noise: freq = 11.66 MHz   (69.7 %), step = 861.4 kHz    (256 m%)
+
+    noise: freq = 12.59 MHz     (70 %), step = 930.1 kHz    (256 m%)
+
+    noise: freq = 13.59 MHz   (70.3 %), step = 1.004 MHz    (256 m%)
+
+    noise: freq = 14.68 MHz   (70.5 %), step = 1.084 MHz    (256 m%)
+
+    noise: freq = 15.85 MHz   (70.8 %), step = 1.171 MHz    (256 m%)
+
+    noise: freq = 17.11 MHz     (71 %), step = 1.264 MHz    (256 m%)
+
+    noise: freq = 18.48 MHz   (71.3 %), step = 1.365 MHz    (256 m%)
+
+    noise: freq = 19.95 MHz   (71.5 %), step = 1.474 MHz    (256 m%)
+
+    noise: freq = 21.54 MHz   (71.8 %), step = 1.592 MHz    (256 m%)
+
+    noise: freq = 23.26 MHz   (72.1 %), step = 1.719 MHz    (256 m%)
+
+    noise: freq = 25.12 MHz   (72.3 %), step = 1.856 MHz    (256 m%)
+
+    noise: freq = 27.12 MHz   (72.6 %), step = 2.004 MHz    (256 m%)
+
+    noise: freq = 29.29 MHz   (72.8 %), step = 2.164 MHz    (256 m%)
+
+    noise: freq = 31.62 MHz   (73.1 %), step = 2.336 MHz    (256 m%)
+
+    noise: freq = 34.15 MHz   (73.3 %), step = 2.523 MHz    (256 m%)
+
+    noise: freq = 36.87 MHz   (73.6 %), step = 2.724 MHz    (256 m%)
+
+    noise: freq = 39.81 MHz   (73.8 %), step = 2.941 MHz    (256 m%)
+
+    noise: freq = 42.99 MHz   (74.1 %), step = 3.176 MHz    (256 m%)
+
+    noise: freq = 46.42 MHz   (74.4 %), step = 3.429 MHz    (256 m%)
+
+    noise: freq = 50.12 MHz   (74.6 %), step = 3.703 MHz    (256 m%)
+
+    noise: freq = 54.12 MHz   (74.9 %), step = 3.998 MHz    (256 m%)
+
+    noise: freq = 58.43 MHz   (75.1 %), step = 4.317 MHz    (256 m%)
+
+    noise: freq = 63.1 MHz    (75.4 %), step = 4.662 MHz    (256 m%)
+
+    noise: freq = 68.13 MHz   (75.6 %), step = 5.033 MHz    (256 m%)
+
+    noise: freq = 73.56 MHz   (75.9 %), step = 5.435 MHz    (256 m%)
+
+    noise: freq = 79.43 MHz   (76.2 %), step = 5.869 MHz    (256 m%)
+
+    noise: freq = 85.77 MHz   (76.4 %), step = 6.337 MHz    (256 m%)
+
+    noise: freq = 92.61 MHz   (76.7 %), step = 6.842 MHz    (256 m%)
+
+    noise: freq = 100 MHz     (76.9 %), step = 7.388 MHz    (256 m%)
+
+    noise: freq = 108 MHz     (77.2 %), step = 7.978 MHz    (256 m%)
+
+    noise: freq = 116.6 MHz   (77.4 %), step = 8.614 MHz    (256 m%)
+
+    noise: freq = 125.9 MHz   (77.7 %), step = 9.301 MHz    (256 m%)
+
+    noise: freq = 135.9 MHz   (77.9 %), step = 10.04 MHz    (256 m%)
+
+    noise: freq = 146.8 MHz   (78.2 %), step = 10.84 MHz    (256 m%)
+
+    noise: freq = 158.5 MHz   (78.5 %), step = 11.71 MHz    (256 m%)
+
+    noise: freq = 171.1 MHz   (78.7 %), step = 12.64 MHz    (256 m%)
+
+    noise: freq = 184.8 MHz     (79 %), step = 13.65 MHz    (256 m%)
+
+    noise: freq = 199.5 MHz   (79.2 %), step = 14.74 MHz    (256 m%)
+
+    noise: freq = 215.4 MHz   (79.5 %), step = 15.92 MHz    (256 m%)
+
+    noise: freq = 232.6 MHz   (79.7 %), step = 17.19 MHz    (256 m%)
+
+    noise: freq = 251.2 MHz     (80 %), step = 18.56 MHz    (256 m%)
+
+    noise: freq = 271.2 MHz   (80.3 %), step = 20.04 MHz    (256 m%)
+
+    noise: freq = 292.9 MHz   (80.5 %), step = 21.64 MHz    (256 m%)
+
+    noise: freq = 316.2 MHz   (80.8 %), step = 23.36 MHz    (256 m%)
+
+    noise: freq = 341.5 MHz     (81 %), step = 25.23 MHz    (256 m%)
+
+    noise: freq = 368.7 MHz   (81.3 %), step = 27.24 MHz    (256 m%)
+
+    noise: freq = 398.1 MHz   (81.5 %), step = 29.41 MHz    (256 m%)
+
+    noise: freq = 429.9 MHz   (81.8 %), step = 31.76 MHz    (256 m%)
+
+    noise: freq = 464.2 MHz   (82.1 %), step = 34.29 MHz    (256 m%)
+
+    noise: freq = 501.2 MHz   (82.3 %), step = 37.03 MHz    (256 m%)
+
+    noise: freq = 541.2 MHz   (82.6 %), step = 39.98 MHz    (256 m%)
+
+    noise: freq = 584.3 MHz   (82.8 %), step = 43.17 MHz    (256 m%)
+
+    noise: freq = 631 MHz     (83.1 %), step = 46.62 MHz    (256 m%)
+
+    noise: freq = 681.3 MHz   (83.3 %), step = 50.33 MHz    (256 m%)
+
+    noise: freq = 735.6 MHz   (83.6 %), step = 54.35 MHz    (256 m%)
+
+    noise: freq = 794.3 MHz   (83.8 %), step = 58.69 MHz    (256 m%)
+
+    noise: freq = 857.7 MHz   (84.1 %), step = 63.37 MHz    (256 m%)
+
+    noise: freq = 926.1 MHz   (84.4 %), step = 68.42 MHz    (256 m%)
+
+    noise: freq = 1 GHz       (84.6 %), step = 73.88 MHz    (256 m%)
+
+    noise: freq = 1.08 GHz    (84.9 %), step = 79.78 MHz    (256 m%)
+
+    noise: freq = 1.166 GHz   (85.1 %), step = 86.14 MHz    (256 m%)
+
+    noise: freq = 1.259 GHz   (85.4 %), step = 93.01 MHz    (256 m%)
+
+    noise: freq = 1.359 GHz   (85.6 %), step = 100.4 MHz    (256 m%)
+
+    noise: freq = 1.468 GHz   (85.9 %), step = 108.4 MHz    (256 m%)
+
+    noise: freq = 1.585 GHz   (86.2 %), step = 117.1 MHz    (256 m%)
+
+    noise: freq = 1.711 GHz   (86.4 %), step = 126.4 MHz    (256 m%)
+
+    noise: freq = 1.848 GHz   (86.7 %), step = 136.5 MHz    (256 m%)
+
+    noise: freq = 1.995 GHz   (86.9 %), step = 147.4 MHz    (256 m%)
+
+    noise: freq = 2.154 GHz   (87.2 %), step = 159.2 MHz    (256 m%)
+
+    noise: freq = 2.326 GHz   (87.4 %), step = 171.9 MHz    (256 m%)
+
+    noise: freq = 2.512 GHz   (87.7 %), step = 185.6 MHz    (256 m%)
+
+    noise: freq = 2.712 GHz   (87.9 %), step = 200.4 MHz    (256 m%)
+
+    noise: freq = 2.929 GHz   (88.2 %), step = 216.4 MHz    (256 m%)
+
+    noise: freq = 3.162 GHz   (88.5 %), step = 233.6 MHz    (256 m%)
+
+    noise: freq = 3.415 GHz   (88.7 %), step = 252.3 MHz    (256 m%)
+
+    noise: freq = 3.687 GHz     (89 %), step = 272.4 MHz    (256 m%)
+
+    noise: freq = 3.981 GHz   (89.2 %), step = 294.1 MHz    (256 m%)
+
+    noise: freq = 4.299 GHz   (89.5 %), step = 317.6 MHz    (256 m%)
+
+    noise: freq = 4.642 GHz   (89.7 %), step = 342.9 MHz    (256 m%)
+
+    noise: freq = 5.012 GHz     (90 %), step = 370.3 MHz    (256 m%)
+
+    noise: freq = 5.412 GHz   (90.3 %), step = 399.8 MHz    (256 m%)
+
+    noise: freq = 5.843 GHz   (90.5 %), step = 431.7 MHz    (256 m%)
+
+    noise: freq = 6.31 GHz    (90.8 %), step = 466.2 MHz    (256 m%)
+
+    noise: freq = 6.813 GHz     (91 %), step = 503.3 MHz    (256 m%)
+
+    noise: freq = 7.356 GHz   (91.3 %), step = 543.5 MHz    (256 m%)
+
+    noise: freq = 7.943 GHz   (91.5 %), step = 586.9 MHz    (256 m%)
+
+    noise: freq = 8.577 GHz   (91.8 %), step = 633.7 MHz    (256 m%)
+
+    noise: freq = 9.261 GHz   (92.1 %), step = 684.2 MHz    (256 m%)
+
+    noise: freq = 10 GHz      (92.3 %), step = 738.8 MHz    (256 m%)
+
+    noise: freq = 10.8 GHz    (92.6 %), step = 797.8 MHz    (256 m%)
+
+    noise: freq = 11.66 GHz   (92.8 %), step = 861.4 MHz    (256 m%)
+
+    noise: freq = 12.59 GHz   (93.1 %), step = 930.1 MHz    (256 m%)
+
+    noise: freq = 13.59 GHz   (93.3 %), step = 1.004 GHz    (256 m%)
+
+    noise: freq = 14.68 GHz   (93.6 %), step = 1.084 GHz    (256 m%)
+
+    noise: freq = 15.85 GHz   (93.8 %), step = 1.171 GHz    (256 m%)
+
+    noise: freq = 17.11 GHz   (94.1 %), step = 1.264 GHz    (256 m%)
+
+    noise: freq = 18.48 GHz   (94.4 %), step = 1.365 GHz    (256 m%)
+
+    noise: freq = 19.95 GHz   (94.6 %), step = 1.474 GHz    (256 m%)
+
+    noise: freq = 21.54 GHz   (94.9 %), step = 1.592 GHz    (256 m%)
+
+    noise: freq = 23.26 GHz   (95.1 %), step = 1.719 GHz    (256 m%)
+
+    noise: freq = 25.12 GHz   (95.4 %), step = 1.856 GHz    (256 m%)
+
+    noise: freq = 27.12 GHz   (95.6 %), step = 2.004 GHz    (256 m%)
+
+    noise: freq = 29.29 GHz   (95.9 %), step = 2.164 GHz    (256 m%)
+
+    noise: freq = 31.62 GHz   (96.2 %), step = 2.336 GHz    (256 m%)
+
+    noise: freq = 34.15 GHz   (96.4 %), step = 2.523 GHz    (256 m%)
+
+    noise: freq = 36.87 GHz   (96.7 %), step = 2.724 GHz    (256 m%)
+
+    noise: freq = 39.81 GHz   (96.9 %), step = 2.941 GHz    (256 m%)
+
+    noise: freq = 42.99 GHz   (97.2 %), step = 3.176 GHz    (256 m%)
+
+    noise: freq = 46.42 GHz   (97.4 %), step = 3.429 GHz    (256 m%)
+
+    noise: freq = 50.12 GHz   (97.7 %), step = 3.703 GHz    (256 m%)
+
+    noise: freq = 54.12 GHz   (97.9 %), step = 3.998 GHz    (256 m%)
+
+    noise: freq = 58.43 GHz   (98.2 %), step = 4.317 GHz    (256 m%)
+
+    noise: freq = 63.1 GHz    (98.5 %), step = 4.662 GHz    (256 m%)
+
+    noise: freq = 68.13 GHz   (98.7 %), step = 5.033 GHz    (256 m%)
+
+    noise: freq = 73.56 GHz     (99 %), step = 5.435 GHz    (256 m%)
+
+    noise: freq = 79.43 GHz   (99.2 %), step = 5.869 GHz    (256 m%)
+
+    noise: freq = 85.77 GHz   (99.5 %), step = 6.337 GHz    (256 m%)
+
+    noise: freq = 92.61 GHz   (99.7 %), step = 6.842 GHz    (256 m%)
+
+    noise: freq = 100 GHz      (100 %), step = 7.388 GHz    (256 m%)
+
+Accumulated DC solution time =            20.0272 us.
+
+Intrinsic noise analysis time =              15.871 ms.
+
+Total time required for noise analysis `noise': CPU = 6.823 ms, elapsed =
+        15.9249 ms, util. = 42.8%.
+
+Time accumulated: CPU = 181.295 ms, elapsed = 390.363 ms.
+
+Peak resident memory used = 195 Mbytes.
+
+
+
+modelParameter: writing model parameter values to rawfile.
+
+
+Opening the PSF file ../psf/modelParameter.info ...
+
+element: writing instance parameter values to rawfile.
+
+
+Opening the PSF file ../psf/element.info ...
+
+outputParameter: writing output parameter values to rawfile.
+
+
+Opening the PSF file ../psf/outputParameter.info ...
+
+designParamVals: writing netlist parameters to rawfile.
+
+
+Opening the PSFASCII file ../psf/designParamVals.info ...
+
+primitives: writing primitives to rawfile.
+
+
+Opening the PSFASCII file ../psf/primitives.info.primitives ...
+
+subckts: writing subcircuits to rawfile.
+
+
+Opening the PSFASCII file ../psf/subckts.info.subckts ...
+
+Licensing Information:
+Lic Summary:
+[06:31:00.192571] Cdslmd servers:3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+[06:31:00.716873] Feature usage summary:
+[06:31:00.716873] Virtuoso_Multi_mode_Simulation
+
+
+
+Aggregate audit (6:31:00 AM, Tue Mar 10, 2026):
+
+Time used: CPU = 191 ms, elapsed = 465 ms, util. = 41%.
+
+Time spent in licensing: elapsed = 27.5 ms, percentage of total = 5.91%.
+
+Peak memory used = 196 Mbytes.
+
+Simulation started at: 6:31:00 AM, Tue Mar 10, 2026, ended at: 6:31:00 AM, Tue
+        Mar 10, 2026, with elapsed time (wall clock): 465 ms.
+
+spectre completes with 0 errors, 21 warnings, and 15 notices.
+
+reading simulation data...
+      ...successful.

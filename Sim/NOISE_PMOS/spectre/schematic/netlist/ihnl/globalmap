@@ -1,0 +1,14 @@
+CADENCE IHNL11140
+$model
+CHARACTERIZATION/NOISE_PMOS/schematic NOISE_PMOS
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+L L
+W W
+NF NF
+IDS IDS
+VDS VDS
+$endparam

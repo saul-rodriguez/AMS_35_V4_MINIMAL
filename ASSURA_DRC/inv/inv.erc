@@ -1,0 +1,11 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'inv layout_bk INV':
+  info: Assign pin label "GNDA" at (3.200, 1.150) to layer `net_met1'.
+  info: Assign pin label "IN" at (0.250, 4.650) to layer `net_met1'.
+  info: Assign pin label "OUT" at (4.700, 4.850) to layer `net_met1'.
+  info: Assign pin label "VDDA" at (3.450, 8.000) to layer `net_met1'.
+
+***** End of Label Report *****
+

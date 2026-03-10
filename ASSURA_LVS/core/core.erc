@@ -1,0 +1,167 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'XOR2X1 layout CORELIBD':
+  info: Assign pin label "gnd!" at (4.200, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (3.500, 5.200) to layer `net_met1'.
+  info: Assign pin label "B" at (4.900, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (6.300, 3.900) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (4.200, 10.400) to layer `net_met1'.
+
+ Label in cell 'XNOR2X2 layout CORELIBD':
+  info: Assign pin label "gnd!" at (4.200, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (4.900, 3.900) to layer `net_met1'.
+  info: Assign pin label "B" at (3.500, 6.500) to layer `net_met1'.
+  info: Assign pin label "Q" at (4.900, 6.500) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (4.200, 10.400) to layer `net_met1'.
+
+ Label in cell 'NOR2X3 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.100, 0.000) to layer `net_met1'.
+  info: Assign pin label "B" at (0.700, 3.900) to layer `net_met1'.
+  info: Assign pin label "A" at (3.500, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (2.100, 7.800) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.100, 10.400) to layer `net_met1'.
+
+ Label in cell 'HAX3 layout CORELIBD':
+  info: Assign pin label "gnd!" at (6.300, 0.000) to layer `net_met1'.
+  info: Assign pin label "B" at (2.100, 5.200) to layer `net_met1'.
+  info: Assign pin label "CO" at (9.100, 3.900) to layer `net_met1'.
+  info: Assign pin label "A" at (7.700, 6.500) to layer `net_met1'.
+  info: Assign pin label "SUM" at (11.900, 3.900) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (6.300, 10.400) to layer `net_met1'.
+
+ Label in cell 'FILLCAPX8 layout CORELIBD':
+  info: Assign pin label "gnd!" at (5.600, 0.000) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (5.600, 10.400) to layer `net_met1'.
+
+ Label in cell 'FILLCAPX4 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.800, 0.000) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.800, 10.400) to layer `net_met1'.
+
+ Label in cell 'FILLCAPX2 layout CORELIBD':
+  info: Assign pin label "gnd!" at (1.400, 0.000) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (1.400, 10.400) to layer `net_met1'.
+
+ Label in cell 'DFX4 layout CORELIBD':
+  info: Assign pin label "CP" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "gnd!" at (11.200, 0.000) to layer `net_met1'.
+  info: Assign pin label "D" at (6.300, 5.200) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (11.200, 10.400) to layer `net_met1'.
+  info: Assign pin label "Q" at (18.900, 5.200) to layer `net_met1'.
+  info: Assign pin label "QN" at (21.700, 5.200) to layer `net_met1'.
+
+ Label in cell 'DFX3 layout CORELIBD':
+  info: Assign pin label "CP" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "D" at (4.900, 3.900) to layer `net_met1'.
+  info: Assign pin label "gnd!" at (11.200, 0.000) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (11.200, 10.400) to layer `net_met1'.
+  info: Assign pin label "Q" at (18.900, 5.200) to layer `net_met1'.
+  info: Assign pin label "QN" at (21.700, 5.200) to layer `net_met1'.
+
+ Label in cell 'CLKINVX4 layout CORELIBD':
+  info: Assign pin label "gnd!" at (1.400, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 3.900) to layer `net_met1'.
+  info: Assign pin label "Q" at (2.100, 5.200) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (1.400, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX6 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.800, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 7.800) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.800, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX4 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.100, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 7.800) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.100, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX32 layout CORELIBD':
+  info: Assign pin label "gnd!" at (8.400, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (3.500, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (11.900, 5.200) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (8.400, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX3 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.100, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 3.900) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 7.800) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.100, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX24 layout CORELIBD':
+  info: Assign pin label "A" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "gnd!" at (6.300, 0.000) to layer `net_met1'.
+  info: Assign pin label "Q" at (7.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (6.300, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX16 layout CORELIBD':
+  info: Assign pin label "gnd!" at (4.900, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (4.900, 10.400) to layer `net_met1'.
+  info: Assign pin label "Q" at (7.700, 7.800) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX12 layout CORELIBD':
+  info: Assign pin label "gnd!" at (3.500, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 6.500) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (3.500, 10.400) to layer `net_met1'.
+
+ Label in cell 'BUFX2 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.100, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 3.900) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 7.800) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.100, 10.400) to layer `net_met1'.
+
+ Label in cell 'CLKBUFX2 layout CORELIBD':
+  info: Assign pin label "gnd!" at (2.100, 0.000) to layer `net_met1'.
+  info: Assign pin label "A" at (0.700, 3.900) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 7.800) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (2.100, 10.400) to layer `net_met1'.
+
+ Label in cell 'AOI22X3 layout CORELIBD':
+  info: Assign pin label "gnd!" at (3.500, 0.000) to layer `net_met1'.
+  info: Assign pin label "B2" at (0.700, 3.900) to layer `net_met1'.
+  info: Assign pin label "B1" at (2.100, 5.200) to layer `net_met1'.
+  info: Assign pin label "Q" at (3.500, 3.900) to layer `net_met1'.
+  info: Assign pin label "A2" at (4.900, 2.600) to layer `net_met1'.
+  info: Assign pin label "A1" at (4.900, 5.200) to layer `net_met1'.
+  info: Assign pin label "vdd!" at (3.500, 10.400) to layer `net_met1'.
+
+ Label in cell 'inv layout INV':
+  info: Assign pin label "GNDA" at (3.200, 1.150) to layer `net_met1'.
+  info: Assign pin label "IN" at (0.250, 4.650) to layer `net_met1'.
+  info: Assign pin label "OUT" at (4.700, 4.850) to layer `net_met1'.
+  info: Assign pin label "VDDA" at (3.450, 8.050) to layer `net_met1'.
+
+ Label in cell 'counter layout COUNTER':
+  info: Assign pin label "out<7>" at (55.300, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<6>" at (59.500, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<5>" at (63.700, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<4>" at (67.900, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<3>" at (72.100, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<2>" at (76.300, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<1>" at (80.500, 0.300) to layer `net_met3'.
+  info: Assign pin label "out<0>" at (84.700, 0.300) to layer `net_met3'.
+  info: Assign pin label "clk" at (62.300, 114.100) to layer `net_met3'.
+  info: Assign pin label "enable" at (66.500, 114.100) to layer `net_met3'.
+  info: Assign pin label "reset" at (70.700, 114.100) to layer `net_met3'.
+  info: Assign pin label "vdd!" at (7.150, 75.000) to layer `net_met2'.
+  info: Assign pin label "gnd!" at (11.650, 81.600) to layer `net_met2'.
+
+ Label in cell 'core layout MINIMAL_CORE':
+  info: Assign pin label "AOUT1" at (90.700, 17.350) to layer `net_met3'.
+  info: Assign pin label "AIN2" at (100.700, 16.900) to layer `net_met3'.
+  info: Assign pin label "AOUT2" at (112.000, 16.750) to layer `net_met3'.
+  info: Assign pin label "COUT<2>" at (96.550, 47.100) to layer `net_met3'.
+  info: Assign pin label "COUT<1>" at (100.700, 46.650) to layer `net_met3'.
+  info: Assign pin label "COUT<0>" at (104.850, 47.100) to layer `net_met3'.
+  info: Assign pin label "CLK" at (82.450, 163.700) to layer `net_met3'.
+  info: Assign pin label "ENABLE" at (86.650, 163.600) to layer `net_met3'.
+  info: Assign pin label "RESET" at (90.850, 163.650) to layer `net_met3'.
+  info: Assign pin label "GNDD" at (31.800, 147.350) to layer `net_met2'.
+  info: Assign pin label "VDDD" at (27.250, 160.950) to layer `net_met2'.
+  info: Assign pin label "GNDA" at (126.200, 22.750) to layer `net_met1'.
+  info: Assign pin label "VDDA" at (165.000, 32.850) to layer `net_met1'.
+
+***** End of Label Report *****
+

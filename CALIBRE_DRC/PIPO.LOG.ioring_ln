@@ -1,0 +1,103 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $
+          : sub-version  IC6.1.8-64b.500.36 
+Started at: 23-Feb-2026  07:39:29
+User Name : saul
+Host Name : edatools
+Directory : /home/saul/projects/AMS_35_V4_MINIMAL
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+WARNING (XSTRM-20): Output Stream file '/home/saul/projects/AMS_35_V4_MINIMAL/CALIBRE_DRC/ioring_ln.calibre.db' already exists. It will be overwritten.
+INFO (XSTRM-217): Reading the layer map file, /opt/pdk/ams/410/cds/HK_C35/TECH_C35B4/TECH_C35B4.layermap
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 MINIMAL_IO
+strmFile                                /home/saul/projects/AMS_35_V4_MINIMAL/CALIBRE_DRC/ioring_ln.calibre.db
+topCell                                 ioring_ln
+view                                    layout
+runDir                                  /home/saul/projects/AMS_35_V4_MINIMAL/CALIBRE_DRC/
+logFile                                 PIPO.LOG.ioring_ln
+summaryFile                             PIPO.SUM.ioring_ln
+techLib                                 TECH_C35B4
+maxVertices                             1024
+layerMap                                /opt/pdk/ams/410/cds/HK_C35/TECH_C35B4/TECH_C35B4.layermap
+userSkillFile                           /opt/pdk/ams/410/cds/HK_C35/skill/ams_sdl.il
+case                                    Preserve
+convertDot                              node
+convertPcellPin                         geometry
+
+INFO (XSTRM-223): 1. Translating cellView IOLIB_4M/g_padonly_VIA2_C/layout as STRUCTURE g_padonly_VIA2_C.
+INFO (XSTRM-223): 2. Translating cellView IOLIB_4M/g_padonly_VIA2/layout as STRUCTURE g_padonly_VIA2.
+INFO (XSTRM-223): 3. Translating cellView IOLIB_4M/g_padonly_VIA3_C/layout as STRUCTURE g_padonly_VIA3_C.
+INFO (XSTRM-223): 4. Translating cellView IOLIB_4M/g_padonly_VIA3/layout as STRUCTURE g_padonly_VIA3.
+INFO (XSTRM-223): 5. Translating cellView IOLIB_4M/g_padonly_VIA1_C/layout as STRUCTURE g_padonly_VIA1_C.
+INFO (XSTRM-223): 6. Translating cellView IOLIB_4M/g_padonly_VIA1/layout as STRUCTURE g_padonly_VIA1.
+INFO (XSTRM-223): 7. Translating cellView IOLIB_4M/g_padonly/layout as STRUCTURE g_padonly.
+INFO (XSTRM-223): 8. Translating cellView IOLIB_4M/GND3IP/layout as STRUCTURE GND3IP.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'MET4:pin' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'MET2:pin' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'MET3:pin' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'MET1:pin' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+INFO (XSTRM-223): 9. Translating cellView IOLIB_4M/GND3RP/layout as STRUCTURE GND3RP.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'changedLayer:tool0' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+INFO (XSTRM-223): 10. Translating cellView IOLIB_4M/ICP/layout as STRUCTURE ICP.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'background:drawing' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+INFO (XSTRM-223): 11. Translating cellView IOLIB_4M/BU2P/layout as STRUCTURE BU2P.
+WARNING (XSTRM-145): The structure name 'g_padonly' has been changed to 'g_padonly_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+WARNING (XSTRM-145): The structure name 'g_padonly_VIA2' has been changed to 'g_padonly_VIA2_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+WARNING (XSTRM-145): The structure name 'g_padonly_VIA2_C' has been changed to 'g_padonly_VIA2_C_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+INFO (XSTRM-223): 12. Translating cellView IOLIB_ANA_4M/g_padonly_VIA2_C/layout as STRUCTURE g_padonly_VIA2_C_0.
+INFO (XSTRM-223): 13. Translating cellView IOLIB_ANA_4M/g_padonly_VIA2/layout as STRUCTURE g_padonly_VIA2_0.
+WARNING (XSTRM-145): The structure name 'g_padonly_VIA3' has been changed to 'g_padonly_VIA3_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+WARNING (XSTRM-145): The structure name 'g_padonly_VIA3_C' has been changed to 'g_padonly_VIA3_C_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+INFO (XSTRM-223): 14. Translating cellView IOLIB_ANA_4M/g_padonly_VIA3_C/layout as STRUCTURE g_padonly_VIA3_C_0.
+INFO (XSTRM-223): 15. Translating cellView IOLIB_ANA_4M/g_padonly_VIA3/layout as STRUCTURE g_padonly_VIA3_0.
+WARNING (XSTRM-145): The structure name 'g_padonly_VIA1' has been changed to 'g_padonly_VIA1_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+WARNING (XSTRM-145): The structure name 'g_padonly_VIA1_C' has been changed to 'g_padonly_VIA1_C_0' by the translator. This could be because multiple cells with the same cell name exist in different libraries, the same cell name has been mapped to multiple cell names, or the cell name length is greater than the '32' that was specified using the '-respectGDSIINameLimit' or '-gdsCellNameLength' option.
+INFO (XSTRM-223): 16. Translating cellView IOLIB_ANA_4M/g_padonly_VIA1_C/layout as STRUCTURE g_padonly_VIA1_C_0.
+INFO (XSTRM-223): 17. Translating cellView IOLIB_ANA_4M/g_padonly_VIA1/layout as STRUCTURE g_padonly_VIA1_0.
+INFO (XSTRM-223): 18. Translating cellView IOLIB_ANA_4M/g_padonly/layout as STRUCTURE g_padonly_0.
+INFO (XSTRM-223): 19. Translating cellView IOLIB_ANA_4M/AVDD3ALLP/layout as STRUCTURE AVDD3ALLP.
+INFO (XSTRM-223): 20. Translating cellView IOLIB_ANA_4M/AGND3ALLP/layout as STRUCTURE AGND3ALLP.
+INFO (XSTRM-223): 21. Translating cellView IOLIB_ANA_4M/APRIO200P/layout as STRUCTURE APRIO200P.
+INFO (XSTRM-223): 22. Translating cellView IOLIB_ANA_4M/APRIOP/layout as STRUCTURE APRIOP.
+INFO (XSTRM-223): 23. Translating cellView IOLIB_4M/PWRCUT_DIG_P_DX/layout as STRUCTURE PWRCUT_DIG_P_DX.
+INFO (XSTRM-223): 24. Translating cellView IOLIB_4M/CORNERP/layout as STRUCTURE CORNERP.
+INFO (XSTRM-223): 25. Translating cellView IOLIB_4M/PERI_SPACER_20_P/layout as STRUCTURE PERI_SPACER_20_P.
+INFO (XSTRM-223): 26. Translating cellView IOLIB_4M/GND3OP/layout as STRUCTURE GND3OP.
+INFO (XSTRM-223): 27. Translating cellView IOLIB_4M/VDD3OP/layout as STRUCTURE VDD3OP.
+INFO (XSTRM-223): 28. Translating cellView IOLIB_4M/VDD3RP/layout as STRUCTURE VDD3RP.
+INFO (XSTRM-223): 29. Translating cellView IOLIB_4M/VDD3IP/layout as STRUCTURE VDD3IP.
+INFO (XSTRM-223): 30. Translating cellView MINIMAL_IO/ioring_ln/layout as STRUCTURE ioring_ln.
+
+Summary of Objects Translated:
+	Scalar Instances:                       634
+	Array Instances:                        226
+	Polygons:                               3217
+	Paths:                                  1966
+	Rectangles:                             202054
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           0
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               6
+	Text:                                   316
+	TextDisplay:                            0
+	Cells:                                  30
+
+Elapsed Time: 0.2s   User Time: 0.1s   CPU Time: 0.0s   Peak VM: 22752KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '14' warning(s) found.

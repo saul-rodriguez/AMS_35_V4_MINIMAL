@@ -1,0 +1,30 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Mar  4 08:10:11 2026 
+Best design point: 1
+Design specs: 
+	INV:inv_tb:1	corner	C1_0 - 
+	INV:inv_tb:1	corner	C1_1 - 
+	INV:inv_tb:1	corner	C1_2 - 
+	INV:inv_tb:1	corner	C1_3 - 
+	INV:inv_tb:1	corner	C1_4 - 
+	INV:inv_tb:1	corner	C1_5 - 
+	INV:inv_tb:1	corner	C1_6 - 
+	INV:inv_tb:1	corner	C1_7 - 
+	INV:inv_tb:1	corner	C1_8 - 
+	INV:inv_tb:1	corner	C1_9 - 
+	INV:inv_tb:1	corner	C1_10 - 
+	INV:inv_tb:1	corner	C1_11 - 
+	INV:inv_tb:1	corner	C1_12 - 
+	INV:inv_tb:1	corner	C1_13 - 
+	INV:inv_tb:1	corner	C1_14 - 
+	INV:inv_tb:1	corner	C1_15 - 
+	INV:inv_tb:1	corner	Nominal - 
+Design parameters: 
+	VDD		3.3
+
+Interactive.5
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.5 completed. 
+Current time: Wed Mar  4 08:10:41 2026 

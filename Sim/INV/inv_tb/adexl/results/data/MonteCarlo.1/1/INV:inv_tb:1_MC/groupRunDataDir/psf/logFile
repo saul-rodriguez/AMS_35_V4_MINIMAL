@@ -1,0 +1,6953 @@
+HEADER
+"PSFversion" "1.00"
+"Log Generator" "drlLog rev. 1.0"
+"Log Time Stamp" "Wed Mar  4 08:24:04 2026"
+"psfversion" "1.4.0"
+"simulator" "spectre"
+"version" "24.1.0.288.isr5"
+"date" "8:24:04 AM, Wed Mar 4, 2026"
+"design" "// Point Netlist Generated on: Mar  4 08:24:03 2026"
+"signalNameType" "spectre"
+"simMode" "APS"
+"measdgt" 0
+"ingold" 2
+"sst2usecolon" 0
+TYPE
+"analysisInst" STRUCT(
+"analysisType" STRING *
+"dataFile" STRING *
+"format" STRING *
+"parent" STRING *
+"sweepVariable" ARRAY ( * ) STRING *
+"description" STRING *
+)
+VALUE
+"nom_dcOp-dc" "analysisInst" (
+"dc"
+"nom/dcOp.dc"
+"PSF"
+""
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+)
+
+"nom_dcOpInfo-info" "analysisInst" (
+"info"
+"nom/dcOpInfo.info"
+"PSF"
+""
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_tran-tran" "analysisInst" (
+"tran"
+"nom/tran.tran.tran"
+"PSF"
+""
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+)
+
+"nom_tranViolations-violations" "analysisInst" (
+"violations"
+"nom/tranViolations.violations"
+"PSF"
+""
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_finalTimeOP-info" "analysisInst" (
+"info"
+"nom/finalTimeOP.info"
+"PSF"
+""
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_modelParameter-info" "analysisInst" (
+"info"
+"nom/modelParameter.info"
+"PSF"
+""
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_element-info" "analysisInst" (
+"info"
+"nom/element.info"
+"PSF"
+""
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_outputParameter-info" "analysisInst" (
+"info"
+"nom/outputParameter.info"
+"PSF"
+""
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_designParamVals-info" "analysisInst" (
+"info"
+"nom/designParamVals.info"
+"PSF"
+""
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+)
+
+"nom_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"nom/primitives.info.primitives"
+"PSF"
+""
+()
+"Circuit Information"
+)
+"nom_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"nom/subckts.info.subckts"
+"PSF"
+""
+()
+"Circuit Information"
+)
+"mc1_dcOp-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_dcOp.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_dcOpInfo-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_dcOpInfo.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_tran-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_tran.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_finalTimeOP-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_finalTimeOP.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_modelParameter-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_modelParameter.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_element-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_element.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_outputParameter-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_outputParameter.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_designParamVals-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_designParamVals.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_primitives-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_primitives.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_subckts-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_subckts.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_separate_001_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/001/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/001/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/001/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/001/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/001/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_element-info" "analysisInst" (
+"info"
+"mc1_separate/001/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/001/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/001/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/001/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_001_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/001/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 1.00000
+)
+
+"mc1_separate_002_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/002/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/002/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/002/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/002/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/002/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_element-info" "analysisInst" (
+"info"
+"mc1_separate/002/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/002/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/002/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/002/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_002_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/002/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 2.00000
+)
+
+"mc1_separate_003_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/003/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/003/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/003/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/003/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/003/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_element-info" "analysisInst" (
+"info"
+"mc1_separate/003/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/003/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/003/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/003/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_003_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/003/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 3.00000
+)
+
+"mc1_separate_004_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/004/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/004/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/004/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_tranViolations-montecarlo" "analysisInst" (
+"montecarlo"
+"mc1_tranViolations.montecarlo"
+"PSF"
+""
+("iteration")
+"Monte Carlo parent"
+)
+"mc1_separate_004_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/004/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/004/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/004/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_element-info" "analysisInst" (
+"info"
+"mc1_separate/004/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/004/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/004/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/004/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_004_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/004/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 4.00000
+)
+
+"mc1_separate_005_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/005/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/005/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/005/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/005/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/005/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_element-info" "analysisInst" (
+"info"
+"mc1_separate/005/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/005/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/005/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/005/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_005_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/005/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 5.00000
+)
+
+"mc1_separate_006_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/006/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/006/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/006/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/006/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/006/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/006/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_element-info" "analysisInst" (
+"info"
+"mc1_separate/006/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/006/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/006/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/006/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_006_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/006/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 6.00000
+)
+
+"mc1_separate_007_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/007/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/007/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/007/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/007/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/007/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/007/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_element-info" "analysisInst" (
+"info"
+"mc1_separate/007/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/007/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/007/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/007/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_007_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/007/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 7.00000
+)
+
+"mc1_separate_008_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/008/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/008/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/008/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/008/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/008/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_element-info" "analysisInst" (
+"info"
+"mc1_separate/008/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/008/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/008/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/008/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_008_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/008/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 8.00000
+)
+
+"mc1_separate_009_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/009/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/009/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/009/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/009/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/009/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_element-info" "analysisInst" (
+"info"
+"mc1_separate/009/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/009/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/009/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/009/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_009_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/009/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 9.00000
+)
+
+"mc1_separate_010_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/010/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/010/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/010/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/010/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/010/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/010/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_element-info" "analysisInst" (
+"info"
+"mc1_separate/010/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/010/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/010/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/010/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_010_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/010/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 10.0000
+)
+
+"mc1_separate_011_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/011/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/011/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/011/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/011/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/011/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_element-info" "analysisInst" (
+"info"
+"mc1_separate/011/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/011/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/011/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/011/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_011_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/011/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 11.0000
+)
+
+"mc1_separate_012_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/012/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/012/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/012/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/012/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/012/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/012/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_element-info" "analysisInst" (
+"info"
+"mc1_separate/012/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/012/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/012/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/012/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_012_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/012/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 12.0000
+)
+
+"mc1_separate_013_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/013/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/013/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/013/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/013/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/013/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/013/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_element-info" "analysisInst" (
+"info"
+"mc1_separate/013/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/013/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/013/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/013/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_013_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/013/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 13.0000
+)
+
+"mc1_separate_014_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/014/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/014/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/014/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/014/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/014/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/014/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_element-info" "analysisInst" (
+"info"
+"mc1_separate/014/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/014/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/014/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/014/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_014_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/014/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 14.0000
+)
+
+"mc1_separate_015_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/015/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/015/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/015/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/015/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/015/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_element-info" "analysisInst" (
+"info"
+"mc1_separate/015/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/015/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/015/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/015/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_015_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/015/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 15.0000
+)
+
+"mc1_separate_016_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/016/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/016/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/016/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/016/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/016/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/016/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_element-info" "analysisInst" (
+"info"
+"mc1_separate/016/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/016/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/016/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/016/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_016_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/016/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 16.0000
+)
+
+"mc1_separate_017_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/017/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/017/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/017/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/017/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/017/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_element-info" "analysisInst" (
+"info"
+"mc1_separate/017/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/017/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/017/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/017/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_017_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/017/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 17.0000
+)
+
+"mc1_separate_018_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/018/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/018/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/018/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/018/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/018/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/018/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_element-info" "analysisInst" (
+"info"
+"mc1_separate/018/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/018/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/018/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/018/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_018_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/018/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 18.0000
+)
+
+"mc1_separate_019_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/019/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/019/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/019/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/019/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/019/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_element-info" "analysisInst" (
+"info"
+"mc1_separate/019/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/019/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/019/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/019/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_019_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/019/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 19.0000
+)
+
+"mc1_separate_020_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/020/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/020/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/020/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/020/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/020/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/020/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_element-info" "analysisInst" (
+"info"
+"mc1_separate/020/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/020/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/020/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/020/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_020_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/020/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 20.0000
+)
+
+"mc1_separate_021_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/021/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/021/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/021/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/021/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/021/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_element-info" "analysisInst" (
+"info"
+"mc1_separate/021/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/021/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/021/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/021/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_021_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/021/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 21.0000
+)
+
+"mc1_separate_022_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/022/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/022/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/022/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/022/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/022/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/022/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_element-info" "analysisInst" (
+"info"
+"mc1_separate/022/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/022/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/022/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/022/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_022_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/022/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 22.0000
+)
+
+"mc1_separate_023_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/023/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/023/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/023/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/023/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/023/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_element-info" "analysisInst" (
+"info"
+"mc1_separate/023/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/023/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/023/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/023/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_023_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/023/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 23.0000
+)
+
+"mc1_separate_024_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/024/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/024/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/024/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/024/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/024/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/024/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_element-info" "analysisInst" (
+"info"
+"mc1_separate/024/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/024/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/024/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/024/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_024_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/024/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 24.0000
+)
+
+"mc1_separate_025_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/025/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/025/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/025/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/025/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/025/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_element-info" "analysisInst" (
+"info"
+"mc1_separate/025/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/025/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/025/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/025/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_025_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/025/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 25.0000
+)
+
+"mc1_separate_026_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/026/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/026/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/026/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/026/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/026/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/026/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_element-info" "analysisInst" (
+"info"
+"mc1_separate/026/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/026/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/026/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/026/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_026_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/026/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 26.0000
+)
+
+"mc1_separate_027_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/027/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/027/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/027/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/027/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/027/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_element-info" "analysisInst" (
+"info"
+"mc1_separate/027/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/027/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/027/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/027/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_027_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/027/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 27.0000
+)
+
+"mc1_separate_028_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/028/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/028/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/028/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/028/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/028/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/028/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_element-info" "analysisInst" (
+"info"
+"mc1_separate/028/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/028/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/028/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/028/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_028_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/028/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 28.0000
+)
+
+"mc1_separate_029_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/029/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/029/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/029/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/029/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/029/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_element-info" "analysisInst" (
+"info"
+"mc1_separate/029/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/029/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/029/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/029/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_029_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/029/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 29.0000
+)
+
+"mc1_separate_030_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/030/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/030/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/030/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/030/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/030/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/030/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_element-info" "analysisInst" (
+"info"
+"mc1_separate/030/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/030/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/030/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/030/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_030_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/030/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 30.0000
+)
+
+"mc1_separate_031_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/031/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/031/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/031/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/031/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/031/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_element-info" "analysisInst" (
+"info"
+"mc1_separate/031/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/031/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/031/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/031/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_031_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/031/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 31.0000
+)
+
+"mc1_separate_032_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/032/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/032/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/032/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/032/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/032/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/032/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_element-info" "analysisInst" (
+"info"
+"mc1_separate/032/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/032/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/032/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/032/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_032_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/032/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 32.0000
+)
+
+"mc1_separate_033_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/033/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/033/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/033/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/033/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/033/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_element-info" "analysisInst" (
+"info"
+"mc1_separate/033/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/033/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/033/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/033/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_033_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/033/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 33.0000
+)
+
+"mc1_separate_034_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/034/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/034/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/034/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/034/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/034/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/034/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_element-info" "analysisInst" (
+"info"
+"mc1_separate/034/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/034/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/034/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/034/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_034_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/034/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 34.0000
+)
+
+"mc1_separate_035_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/035/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/035/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/035/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/035/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/035/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_element-info" "analysisInst" (
+"info"
+"mc1_separate/035/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/035/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/035/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/035/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_035_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/035/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 35.0000
+)
+
+"mc1_separate_036_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/036/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/036/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/036/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/036/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/036/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/036/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_element-info" "analysisInst" (
+"info"
+"mc1_separate/036/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/036/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/036/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/036/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_036_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/036/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 36.0000
+)
+
+"mc1_separate_037_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/037/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/037/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/037/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/037/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/037/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_element-info" "analysisInst" (
+"info"
+"mc1_separate/037/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/037/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/037/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/037/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_037_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/037/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 37.0000
+)
+
+"mc1_separate_038_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/038/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/038/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/038/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/038/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/038/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/038/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_element-info" "analysisInst" (
+"info"
+"mc1_separate/038/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/038/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/038/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/038/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_038_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/038/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 38.0000
+)
+
+"mc1_separate_039_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/039/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/039/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/039/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/039/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/039/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_element-info" "analysisInst" (
+"info"
+"mc1_separate/039/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/039/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/039/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/039/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_039_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/039/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 39.0000
+)
+
+"mc1_separate_040_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/040/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/040/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/040/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/040/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/040/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/040/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_element-info" "analysisInst" (
+"info"
+"mc1_separate/040/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/040/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/040/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/040/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_040_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/040/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 40.0000
+)
+
+"mc1_separate_041_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/041/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/041/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/041/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/041/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/041/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_element-info" "analysisInst" (
+"info"
+"mc1_separate/041/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/041/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/041/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/041/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_041_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/041/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 41.0000
+)
+
+"mc1_separate_042_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/042/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/042/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/042/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/042/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/042/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/042/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_element-info" "analysisInst" (
+"info"
+"mc1_separate/042/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/042/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/042/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/042/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_042_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/042/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 42.0000
+)
+
+"mc1_separate_043_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/043/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/043/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/043/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/043/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/043/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_element-info" "analysisInst" (
+"info"
+"mc1_separate/043/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/043/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/043/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/043/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_043_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/043/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 43.0000
+)
+
+"mc1_separate_044_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/044/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/044/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/044/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/044/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/044/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/044/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_element-info" "analysisInst" (
+"info"
+"mc1_separate/044/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/044/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/044/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/044/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_044_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/044/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 44.0000
+)
+
+"mc1_separate_045_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/045/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/045/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/045/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/045/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/045/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_element-info" "analysisInst" (
+"info"
+"mc1_separate/045/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/045/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/045/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/045/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_045_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/045/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 45.0000
+)
+
+"mc1_separate_046_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/046/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/046/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/046/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/046/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/046/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/046/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_element-info" "analysisInst" (
+"info"
+"mc1_separate/046/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/046/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/046/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/046/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_046_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/046/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 46.0000
+)
+
+"mc1_separate_047_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/047/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/047/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/047/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/047/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/047/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_element-info" "analysisInst" (
+"info"
+"mc1_separate/047/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/047/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/047/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/047/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_047_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/047/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 47.0000
+)
+
+"mc1_separate_048_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/048/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/048/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/048/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/048/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/048/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/048/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_element-info" "analysisInst" (
+"info"
+"mc1_separate/048/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/048/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/048/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/048/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_048_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/048/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 48.0000
+)
+
+"mc1_separate_049_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/049/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/049/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/049/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/049/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/049/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_element-info" "analysisInst" (
+"info"
+"mc1_separate/049/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/049/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/049/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/049/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_049_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/049/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 49.0000
+)
+
+"mc1_separate_050_dcOp-dc" "analysisInst" (
+"dc"
+"mc1_separate/050/dcOp.dc"
+"PSF"
+"mc1_dcOp-montecarlo"
+()
+"DC Analysis `dcOp'"
+) PROP(
+"data_type" "scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_dcOpInfo-info" "analysisInst" (
+"info"
+"mc1_separate/050/dcOpInfo.info"
+"PSF"
+"mc1_dcOpInfo-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_tran-tran" "analysisInst" (
+"tran"
+"mc1_separate/050/tran.tran.tran"
+"PSF"
+"mc1_tran-montecarlo"
+("time")
+"Transient Analysis `tran': time = (0 s -> 100 ns)"
+) PROP(
+"data_type" "swept_scalar"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_tranViolations-violations" "analysisInst" (
+"violations"
+"mc1_separate/050/tranViolations.violations"
+"PSF"
+"mc1_tranViolations-montecarlo"
+()
+"tranViolations"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_finalTimeOP-info" "analysisInst" (
+"info"
+"mc1_separate/050/finalTimeOP.info"
+"PSF"
+"mc1_finalTimeOP-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_modelParameter-info" "analysisInst" (
+"info"
+"mc1_separate/050/modelParameter.info"
+"PSF"
+"mc1_modelParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_element-info" "analysisInst" (
+"info"
+"mc1_separate/050/element.info"
+"PSF"
+"mc1_element-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_outputParameter-info" "analysisInst" (
+"info"
+"mc1_separate/050/outputParameter.info"
+"PSF"
+"mc1_outputParameter-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_designParamVals-info" "analysisInst" (
+"info"
+"mc1_separate/050/designParamVals.info"
+"PSF"
+"mc1_designParamVals-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"data_type" "struct"
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_primitives-info.primitives" "analysisInst" (
+"info.primitives"
+"mc1_separate/050/primitives.info.primitives"
+"PSF"
+"mc1_primitives-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+"mc1_separate_050_subckts-info.subckts" "analysisInst" (
+"info.subckts"
+"mc1_separate/050/subckts.info.subckts"
+"PSF"
+"mc1_subckts-montecarlo"
+()
+"Circuit Information"
+) PROP(
+"sweep_tree_type" "leafNode"
+"iteration" 50.0000
+)
+
+END

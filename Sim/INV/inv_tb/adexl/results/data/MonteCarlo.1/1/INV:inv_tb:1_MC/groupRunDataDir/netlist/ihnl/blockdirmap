@@ -1,0 +1,4 @@
+CADENCE IHNL11142
+
+TEST_PDK inv schematic nil verilogams_schematic_veriloga_behavioral_functional_module_spectre_symbol INV inv_tb config 0 cds0
+INV inv_tb schematic nil verilogams_schematic_veriloga_behavioral_functional_module_spectre_symbol INV inv_tb config 1 cds1

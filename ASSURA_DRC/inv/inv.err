@@ -1,0 +1,66 @@
+================================================================================
+Rule No. 437 : PO_R_1 Minimum density of POLY1 area [%] = 14
+
+Real Error Count : 1; Flat Error Count : 2
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout_bk INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             2              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 -0.250        0.500       6.300        9.000
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.250      0.500      6.300      9.000
+
+================================================================================
+Rule No. 488 : M1_R_1 Minimum density of MET1 area [%] = 30
+
+Real Error Count : 1; Flat Error Count : 2
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout_bk INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             2              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 -0.250        0.500       6.300        9.000
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.250      0.500      6.300      9.000
+
+================================================================================
+Rule No. 1384 : # INFO: C35B4/C35B3 ASSURA DRC DECK (REV9 DATE 26-Apr-2011) Last modified 07-Sept-2016 #
+
+Real Error Count : 1; Flat Error Count : 1
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout_bk INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                 -0.250        0.500       6.300        9.000
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X       -0.250      0.500      6.300      9.000
+

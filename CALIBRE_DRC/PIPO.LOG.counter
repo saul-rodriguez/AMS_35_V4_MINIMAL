@@ -1,0 +1,103 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $
+          : sub-version  IC6.1.8-64b.500.36 
+Started at: 23-Feb-2026  07:12:39
+User Name : saul
+Host Name : edatools
+Directory : /home/saul/projects/AMS_35_V4_MINIMAL
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /opt/pdk/ams/410/cds/HK_C35/TECH_C35B4/TECH_C35B4.layermap
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 COUNTER
+strmFile                                /home/saul/projects/AMS_35_V4_MINIMAL/CALIBRE_DRC/counter.calibre.db
+topCell                                 counter
+view                                    layout
+runDir                                  /home/saul/projects/AMS_35_V4_MINIMAL/CALIBRE_DRC/
+logFile                                 PIPO.LOG.counter
+summaryFile                             PIPO.SUM.counter
+techLib                                 TECH_C35B4
+maxVertices                             1024
+layerMap                                /opt/pdk/ams/410/cds/HK_C35/TECH_C35B4/TECH_C35B4.layermap
+userSkillFile                           /opt/pdk/ams/410/cds/HK_C35/skill/ams_sdl.il
+case                                    Preserve
+convertDot                              node
+convertPcellPin                         geometry
+
+INFO (XSTRM-223): 1. Translating customVia TECH_C35B4/VIA1_PR/layout as STRUCTURE VIA1_PR.
+INFO (XSTRM-223): 2. Translating customVia TECH_C35B4/VIA2_DEAST/layout as STRUCTURE VIA2_DEAST.
+INFO (XSTRM-223): 3. Translating customVia TECH_C35B4/VIA2_DWEST/layout as STRUCTURE VIA2_DWEST.
+INFO (XSTRM-223): 4. Translating stdVia TECH_C35B4/VIA1_C/layout as STRUCTURE VIA1_C_CDNS_771830759530.
+INFO (XSTRM-223): 5. Translating stdVia TECH_C35B4/VIA1_C/layout as STRUCTURE VIA1_C_CDNS_771830759531.
+INFO (XSTRM-223): 6. Translating customVia TECH_C35B4/VIA1_DNORTH/layout as STRUCTURE VIA1_DNORTH.
+INFO (XSTRM-223): 7. Translating customVia TECH_C35B4/VIA1_DWEST/layout as STRUCTURE VIA1_DWEST.
+INFO (XSTRM-223): 8. Translating customVia TECH_C35B4/VIA2_DNORTH/layout as STRUCTURE VIA2_DNORTH.
+INFO (XSTRM-223): 9. Translating customVia TECH_C35B4/VIA1_DEAST/layout as STRUCTURE VIA1_DEAST.
+INFO (XSTRM-223): 10. Translating customVia TECH_C35B4/VIA1_DSOUTH/layout as STRUCTURE VIA1_DSOUTH.
+INFO (XSTRM-223): 11. Translating customVia TECH_C35B4/VIA3_DEAST/layout as STRUCTURE VIA3_DEAST.
+INFO (XSTRM-223): 12. Translating customVia TECH_C35B4/VIA3_DNORTH/layout as STRUCTURE VIA3_DNORTH.
+INFO (XSTRM-223): 13. Translating customVia TECH_C35B4/VIA2_DSOUTH/layout as STRUCTURE VIA2_DSOUTH.
+INFO (XSTRM-223): 14. Translating customVia TECH_C35B4/VIA3_DSOUTH/layout as STRUCTURE VIA3_DSOUTH.
+INFO (XSTRM-223): 15. Translating customVia TECH_C35B4/VIA2_PR/layout as STRUCTURE VIA2_PR.
+INFO (XSTRM-223): 16. Translating customVia TECH_C35B4/VIA3_PR/layout as STRUCTURE VIA3_PR.
+INFO (XSTRM-223): 17. Translating customVia TECH_C35B4/VIA1_HC/layout as STRUCTURE VIA1_HC.
+INFO (XSTRM-223): 18. Translating customVia TECH_C35B4/VIA3_DWEST/layout as STRUCTURE VIA3_DWEST.
+INFO (XSTRM-223): 19. Translating cellView CORELIBD/CLKINVX4/layout as STRUCTURE CLKINVX4.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'MET1:pin' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+INFO (XSTRM-223): 20. Translating cellView CORELIBD/CLKBUFX32/layout as STRUCTURE CLKBUFX32.
+INFO (XSTRM-223): 21. Translating cellView CORELIBD/CLKBUFX3/layout as STRUCTURE CLKBUFX3.
+INFO (XSTRM-223): 22. Translating cellView CORELIBD/XNOR2X2/layout as STRUCTURE XNOR2X2.
+INFO (XSTRM-223): 23. Translating cellView CORELIBD/CLKBUFX12/layout as STRUCTURE CLKBUFX12.
+INFO (XSTRM-223): 24. Translating cellView CORELIBD/BUFX2/layout as STRUCTURE BUFX2.
+INFO (XSTRM-223): 25. Translating cellView CORELIBD/CLKBUFX24/layout as STRUCTURE CLKBUFX24.
+INFO (XSTRM-223): 26. Translating cellView CORELIBD/CLKBUFX6/layout as STRUCTURE CLKBUFX6.
+INFO (XSTRM-223): 27. Translating cellView CORELIBD/CLKBUFX2/layout as STRUCTURE CLKBUFX2.
+INFO (XSTRM-223): 28. Translating cellView CORELIBD/CLKBUFX4/layout as STRUCTURE CLKBUFX4.
+INFO (XSTRM-223): 29. Translating cellView CORELIBD/HAX3/layout as STRUCTURE HAX3.
+INFO (XSTRM-223): 30. Translating cellView CORELIBD/NOR2X3/layout as STRUCTURE NOR2X3.
+INFO (XSTRM-223): 31. Translating cellView CORELIBD/AOI22X3/layout as STRUCTURE AOI22X3.
+INFO (XSTRM-223): 32. Translating cellView CORELIBD/DFX3/layout as STRUCTURE DFX3.
+INFO (XSTRM-223): 33. Translating cellView CORELIBD/DFX4/layout as STRUCTURE DFX4.
+INFO (XSTRM-223): 34. Translating cellView CORELIBD/XOR2X1/layout as STRUCTURE XOR2X1.
+INFO (XSTRM-223): 35. Translating cellView CORELIBD/CLKBUFX16/layout as STRUCTURE CLKBUFX16.
+INFO (XSTRM-223): 36. Translating cellView CORELIBD/FILLCAPX4/layout as STRUCTURE FILLCAPX4.
+INFO (XSTRM-223): 37. Translating cellView CORELIBD/FILLCAPX2/layout as STRUCTURE FILLCAPX2.
+INFO (XSTRM-223): 38. Translating cellView CORELIBD/FILLCAPX8/layout as STRUCTURE FILLCAPX8.
+INFO (XSTRM-223): 39. Translating cellView CORELIBD/FILLCELLX2/layout as STRUCTURE FILLCELLX2.
+INFO (XSTRM-223): 40. Translating cellView CORELIBD/FILLCELLX1/layout as STRUCTURE FILLCELLX1.
+INFO (XSTRM-223): 41. Translating cellView CORELIBD/FILLCELLX4/layout as STRUCTURE FILLCELLX4.
+INFO (XSTRM-223): 42. Translating cellView COUNTER/counter/layout as STRUCTURE counter.
+INFO (XSTRM-180): You have not used the '-objectMap' option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the '-objectMap' option to translate/preserve these objects using XStream.
+
+Summary of Objects Translated:
+	Scalar Instances:                       142
+	Array Instances:                        0
+	Polygons:                               210
+	Paths:                                  4
+	Rectangles:                             1016
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           39
+	Custom Vias:                            409
+	CdsGen Vias:                            0
+	Pathsegs:                               543
+	Text:                                   243
+	TextDisplay:                            0
+	Cells:                                  42
+
+Elapsed Time: 0.1s   User Time: 0.1s   CPU Time: 0.0s   Peak VM: 7564KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '1' warning(s) found.

@@ -1,0 +1,150 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $
+          : sub-version  IC6.1.8-64b.500.36 
+Started at: 23-Feb-2026  07:39:29
+User Name : saul
+Host Name : edatools
+Directory : /home/saul/projects/AMS_35_V4_MINIMAL
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+
+                       Individual Cell Statistics - Basic Objects
+---------------------------------------------------------------------------------------------------------------------------------------
+Library/Cell/View               Instance Array   Polygon  Rect   Path   PathSeg   Text   TextDisplay   Line   Dot   Arc   Donut   Ellipse 
+---------------------------------------------------------------------------------------------------------------------------------------
+IOLIB_ANA_4M/g_padonly_VIA2/layout                              98       33      0        0      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/g_padonly_VIA2/layout  98       33      0        0      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/g_padonly/layout       3        0       0        5      0      0         0      0             0      0     0     0       0       
+IOLIB_ANA_4M/g_padonly_VIA1/layout                              93       40      0        0      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/VDD3OP/layout          1        0       366      24387  0      0         16     0             0      0     0     0       0       
+IOLIB_4M/g_padonly_VIA2_C/layout                                0        0       0        3      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/CORNERP/layout         0        0       62       6036   4      0         15     0             0      0     0     0       0       
+IOLIB_4M/GND3IP/layout          1        0       4        10212  153    0         19     0             0      0     0     0       0       
+IOLIB_ANA_4M/g_padonly_VIA3/layout                              93       40      0        0      0      0         0      0             0      0     0     0       0       
+IOLIB_ANA_4M/g_padonly_VIA1_C/layout                            0        0       0        3      0      0         0      0             0      0     0     0       0       
+IOLIB_ANA_4M/g_padonly_VIA2_C/layout                            0        0       0        3      0      0         0      0             0      0     0     0       0       
+IOLIB_ANA_4M/g_padonly_VIA3_C/layout                            0        0       0        3      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/g_padonly_VIA1/layout  93       40      0        0      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/VDD3IP/layout          1        0       384      13542  0      0         19     0             0      0     0     0       0       
+IOLIB_ANA_4M/AGND3ALLP/layout   1        0       306      21796  0      0         16     0             0      0     0     0       0       
+IOLIB_ANA_4M/APRIO200P/layout   1        0       57       10121  613    0         41     0             0      0     0     0       0       
+IOLIB_4M/g_padonly_VIA3_C/layout                                0        0       0        3      0      0         0      0             0      0     0     0       0       
+IOLIB_ANA_4M/AVDD3ALLP/layout   1        0       51       22683  213    0         19     0             0      0     0     0       0       
+MINIMAL_IO/ioring_ln/layout     48       0       0        24     0      6         24     0             0      0     0     0       0       
+IOLIB_4M/VDD3RP/layout          1        0       350      16078  0      0         18     0             0      0     0     0       0       
+IOLIB_ANA_4M/APRIOP/layout      1        0       57       10116  614    0         41     0             0      0     0     0       0       
+IOLIB_4M/g_padonly_VIA3/layout  93       40      0        0      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/GND3OP/layout          1        0       41       18301  361    0         18     0             0      0     0     0       0       
+IOLIB_4M/PERI_SPACER_20_P/layout                                0        0       28       5971   0      0         5      0             0      0     0     0       0       
+IOLIB_4M/PWRCUT_DIG_P_DX/layout 0        0       565      6854   0      0         13     0             0      0     0     0       0       
+IOLIB_4M/GND3RP/layout          1        0       397      13502  0      0         18     0             0      0     0     0       0       
+IOLIB_ANA_4M/g_padonly/layout   3        0       0        5      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/BU2P/layout            1        0       308      11230  4      0         17     0             0      0     0     0       0       
+IOLIB_4M/g_padonly_VIA1_C/layout                                0        0       0        3      0      0         0      0             0      0     0     0       0       
+IOLIB_4M/ICP/layout             1        0       241      11173  4      0         17     0             0      0     0     0       0       
+---------------------------------------------------------------------------------------------------------------------------------------
+
+                       Individual Cell Statistics - Advanced Objects
+---------------------------------------------------------------------------------------------------------------------------------------
+Library/Cell/View               PRBdy    OtherBdy   AreaBlkg   LayerBlkg  AreaHalo   Row   Marker   CustVia   StdVia    CdsGenVia
+---------------------------------------------------------------------------------------------------------------------------------------
+IOLIB_ANA_4M/g_padonly_VIA2/layout                              0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly_VIA2/layout  0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly/layout       0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/g_padonly_VIA1/layout                              0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/VDD3OP/layout          0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly_VIA2_C/layout                                0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/CORNERP/layout         0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/GND3IP/layout          0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/g_padonly_VIA3/layout                              0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/g_padonly_VIA1_C/layout                            0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/g_padonly_VIA2_C/layout                            0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/g_padonly_VIA3_C/layout                            0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly_VIA1/layout  0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/VDD3IP/layout          0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/AGND3ALLP/layout   0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/APRIO200P/layout   0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly_VIA3_C/layout                                0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/AVDD3ALLP/layout   0        0          0          0          0          0     0        0         0         0        
+MINIMAL_IO/ioring_ln/layout     0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/VDD3RP/layout          0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/APRIOP/layout      0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly_VIA3/layout  0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/GND3OP/layout          0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/PERI_SPACER_20_P/layout                                0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/PWRCUT_DIG_P_DX/layout 0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/GND3RP/layout          0        0          0          0          0          0     0        0         0         0        
+IOLIB_ANA_4M/g_padonly/layout   0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/BU2P/layout            0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/g_padonly_VIA1_C/layout                                0        0          0          0          0          0     0        0         0         0        
+IOLIB_4M/ICP/layout             0        0          0          0          0          0     0        0         0         0        
+---------------------------------------------------------------------------------------------------------------------------------------
+
+                       Statistics of Layers 
+---------------------------------------------------------------------------------------------------------------------------------------
+Cadence         Cadence         Stream  Stream   
+Layer           Purpose         Layer   Datatype  Polygon  Rect     Path     Text     TextDisplay   Line Dot Arc Donut Ellipse Pathseg
+---------------------------------------------------------------------------------------------------------------------------------------
+MET1            drawing         35      0         1094     395      742      0        0             0    0   0   0     0      0      
+PPLUS           drawing         24      0         272      120      128      0        0             0    0   0   0     0      0      
+PIN             metal1          61      2         2        0        0        0        0             0    0   0   0     0      0      
+MET2            drawing         37      0         683      354      545      0        0             0    0   0   0     0      6      
+PIN             metal3          61      4         0        0        0        130      0             0    0   0   0     0      0      
+text            drawing         61      0         0        0        0        144      0             0    0   0   0     0      0      
+SUBDEF          drawing         62      3         18       17       0        0        0             0    0   0   0     0      0      
+PIN             metal4          61      5         0        0        0        12       0             0    0   0   0     0      0      
+METRES          via1            62      56        0        4        0        0        0             0    0   0   0     0      0      
+PIN             pad             61      10        0        0        0        8        0             0    0   0   0     0      0      
+NPLUS           drawing         23      0         200      130      79       0        0             0    0   0   0     0      0      
+POLY1           drawing         20      0         147      93       8        0        0             0    0   0   0     0      0      
+VIA3            drawing         41      0         0        31780    0        0        0             0    0   0   0     0      0      
+CONT            drawing         34      0         0        86699    0        0        0             0    0   0   0     0      0      
+DIODE           drawing         62      11        28       48       0        0        0             0    0   0   0     0      0      
+POLY2           drawing         30      0         2        18       0        0        0             0    0   0   0     0      0      
+RESTRM          drawing         62      14        0        62       0        0        0             0    0   0   0     0      0      
+MET3            drawing         39      0         145      260      216      0        0             0    0   0   0     0      0      
+DIFF            drawing         10      0         488      328      248      0        0             0    0   0   0     0      0      
+PIN             metal2          61      3         0        0        0        22       0             0    0   0   0     0      0      
+METRES          via2            62      57        1        4        0        0        0             0    0   0   0     0      0      
+PAD             drawing         40      0         0        2        0        0        0             0    0   0   0     0      0      
+NTUB            drawing         5       0         58       115      0        0        0             0    0   0   0     0      0      
+CELBOX          drawing         62      1         0        15       0        0        0             0    0   0   0     0      0      
+VIA1            drawing         36      0         0        41610    0        0        0             0    0   0   0     0      0      
+VIA2            drawing         38      0         0        39723    0        0        0             0    0   0   0     0      0      
+PO2CUT          drawing         62      32        2        0        0        0        0             0    0   0   0     0      0      
+RESDEF          drawing         62      13        59       116      0        0        0             0    0   0   0     0      0      
+MET4            drawing         42      0         18       161      0        0        0             0    0   0   0     0      0      
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Summary of Objects Translated:
+	Scalar Instances:		634
+	Array Instances:		226
+	Polygons:			3217
+	Paths:				1966
+	Rectangles:			202054
+	Lines:				0
+	Arcs:				0
+	Donuts:				0
+	Dots:				0
+	Ellipses:			0
+	Boundaries:			0
+	Area Blockages:			0
+	Layer Blockages:		0
+	Area Halos:			0
+	Markers:			0
+	Rows:				0
+	Standard Vias:			0
+	Custom Vias:			0
+	CdsGen Vias:			0
+	Pathsegs:			6
+	Text:				316
+	TextDisplay:		0
+	Cells:				30
+Design Libraries: 
+
+DEFINE MINIMAL_IO	/home/saul/projects/AMS_35_V4_MINIMAL/MINIMAL_IO
+DEFINE IOLIB_4M	/opt/pdk/ams/410/cds/HK_C35/IOLIB_4M
+DEFINE IOLIB_ANA_4M	/opt/pdk/ams/410/cds/HK_C35/IOLIB_ANA_4M

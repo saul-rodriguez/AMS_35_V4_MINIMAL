@@ -1,0 +1,24 @@
+
+// Library name: TEST_PDK
+// Cell name: inv
+// View name: schematic
+// Inherited view list: verilogams schematic veriloga behavioral
+// functional module spectre symbol
+subckt inv GNDA IN OUT VDDA
+    MN0 (OUT IN GNDA GNDA) modn w=1u l=0.35u as=8.5e-13 ad=8.5e-13 ps=2.7u \
+        pd=2.7u nrd=0.5 nrs=0.5 ng=1
+    MP0 (OUT IN VDDA VDDA) modp w=1u l=0.35u as=8.5e-13 ad=8.5e-13 ps=2.7u \
+        pd=2.7u nrd=0.5 nrs=0.5 ng=1
+ends inv
+// End of subcircuit definition.
+
+// Library name: INV
+// Cell name: inv_tb
+// View name: schematic
+// Inherited view list: verilogams schematic veriloga behavioral
+// functional module  spectre symbol
+I0 (0 IN OUT net1) inv
+V0 (net1 0) vsource dc=3.3 type=dc
+V1 (IN 0) vsource type=pulse val0=0 val1=3.3 period=20n delay=2n rise=10p \
+        fall=10p width=10n
+C0 (OUT 0) capacitor c=2f

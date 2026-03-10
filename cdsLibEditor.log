@@ -1,0 +1,20 @@
+\o Program:		@(#)$CDS: cdsLibEditor version 6.1.8 - CAT37 04/25/2024 14:36 (csvcm36c-7) $
+\o Sub version:		sub-version  s364 
+\o Arguments:		-cdslib /home/saul/projects/AMS_35_V4_MINIMAL/cds.lib -mpssession virtuoso32224 -mpshost edatools -mpsversion 6.18 
+\o Working Directory:	edatools:/home/saul/projects/AMS_35_V4_MINIMAL
+\o 64-bit offsets
+\a nrSetWindowVisibility(cdsLibEditor "show")
+\o Qt version: 		5.9.1
+\a nrSetCurrentWindow(cdsLibEditor)
+\a nrResizeWindow(cdsLibEditor list(1632 315 500 400))
+\a nrSetCurrentWindow(cdsLibEditor)
+\a nrListItemAction(cdsLibEditor->mainTable 0 0)
+\o Active cell: 0 0 "analogLib"
+\a nrResizeWindow(cdsLibEditor list(1124 312 500 400))
+\a nrListItemAction(cdsLibEditor->mainTable 49 1)
+\o Active cell: 49 1 "/home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION"
+\a nrListItemRename(cdsLibEditor->mainTable, 49 1 "./CHARACTERIZATION")
+\a nrListItemAction(cdsLibEditor->mainTable 50 0)
+\o Active cell: 50 0 ""
+\a cdsLibEditor->fileSaveButton->value = t
+\a exit(0)

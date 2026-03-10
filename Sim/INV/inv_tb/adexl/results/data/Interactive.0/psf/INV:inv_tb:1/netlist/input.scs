@@ -1,0 +1,46 @@
+// Point Netlist Generated on: Mar  4 07:12:32 2026
+// Generated for: spectre
+// Design Netlist Generated on: Mar  4 07:12:31 2026
+// Design library name: INV
+// Design cell name: inv_tb
+// Design view name: config
+simulator lang=spectre
+global 0
+include "/opt/pdk/ams/410/spectre/c35/soac/soac.scs"
+parameters temperature=27
+include "/opt/pdk/ams/410/spectre/c35/soac/processOption.scs"
+include "/opt/pdk/ams/410/spectre/c35/soac/cmos53.scs" section=cmostm
+include "/opt/pdk/ams/410/spectre/c35/soac/res.scs" section=restm
+include "/opt/pdk/ams/410/spectre/c35/soac/cap.scs" section=captm
+include "/opt/pdk/ams/410/spectre/c35/soac/bip.scs" section=biptm
+include "/opt/pdk/ams/410/spectre/c35/soac/ind.scs" section=indtm
+include "/opt/pdk/ams/410/spectre/c35/soac/esddiode.scs" section=esddiodetm
+
+// Library name: INV
+// Cell name: inv_tb
+// View name: schematic
+// Inherited view list: verilogams veriloga behavioral functional module
+// schematic spectre symbol
+I0 (0 IN OUT net1) inv
+V0 (net1 0) vsource dc=3.3 type=dc
+V1 (IN 0) vsource type=pulse val0=0 val1=3.3 period=20n delay=2n rise=10p \
+        fall=10p width=10n
+C0 (OUT 0) capacitor c=2f
+simulatorOptions options psfversion="1.4.0" reltol=100e-6 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 homotopy=all limit=delta scalem=1.0 \
+    scale=1.0 compatible=spice2 gmin=1e-12 rforce=1 maxnotes=5 maxwarns=5 \
+    digits=5 cols=80 pivrel=1e-3 sensfile="../psf/sens.output" \
+    checklimitdest=psf enable_pre_ver=yes ignorezerovar=yes 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+tran tran stop=1u errpreset=conservative write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub
+ahdl_include "/home/saul/projects/TEST_AMS45_V4/TEST_PDK/inv/veriloga/veriloga.va"

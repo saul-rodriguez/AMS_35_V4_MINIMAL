@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Mar  4 07:31:54 2026
+// Design library name: INV
+// Design cell name: inv_tb
+// Design view name: config
+simulator lang=spectre
+global 0

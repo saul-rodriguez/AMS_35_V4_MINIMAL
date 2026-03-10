@@ -1,0 +1,1 @@
+/home/saul/projects/AMS35_DIG/test_mix/innovus/FEOADesignlib/counter/counter_loaded_fp_pw_pin_placed/mmmc/modes/functional/functional.sdc

@@ -1,0 +1,8 @@
+HEADER
+"PSFversion" "1.00"
+"MN0n" "PRIMLIB_nmos4_spectre"
+"MP0n" "PRIMLIB_pmos4_spectre"
+"GNDAv" ":1v"
+"INv" ":2v"
+"OUTv" ":3v"
+"VDDAv" ":4v"

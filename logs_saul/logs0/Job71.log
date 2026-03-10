@@ -1,0 +1,2240 @@
+\# Program start time:     UTC 2026.03.05 10:26:44.187
+\# Local time: UTC (UTC+00:00) 2026.03.05 10:26:44.187
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
+\o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuoso47938 -mpshost edatools -davinciService DaVinciService_47938_1772699865 -log /home/saul/projects/AMS_35_V4_MINIMAL/logs_saul/logs0/Job71.log -licenseLockFileName /home/saul/projects/AMS_35_V4_MINIMAL/.tmp_saul/.edatools_47938 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 71
+\# Host name (type):	edatools (x86_64)
+\# Operating system:	Linux 6.17.0-14-generic #14~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Jan 15 15:52:10 UTC 2
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:8137 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	      1,349 MB
+\# Available memory:	     58,991 MB
+\# System memory:	     72,238 MB
+\# Maximum memory size:	     71,009 MB
+\# Max mem available:	     59,110 MB
+\# Initial memory used:	        119 MB
+\#        process size:	      1,676 MB
+\# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		saul
+\o Working Directory:	edatools:/home/saul/projects/AMS_35_V4_MINIMAL
+\# Process Id:		210735
+\o 
+\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         231 MB, process size 1,911 MB at UTC 2026.03.05 10:26:45.153
+\o Loading adexl.cxt 
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso47938, host=edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
+\o INFO (ELI-00304) The registration of the child 210735 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\# [10:26:44.445322] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+\o ......................................................................................
+\o            ams AG HIT-Kit v.ams_4.10
+\o ......................................................................................
+\o COPYRIGHT (c) 2012 Full Service Foundry @ ams AG.  ALL RIGHTS RESERVED
+\o This HIT-Kit and attached documentation are confidential information and may 
+\o only be used as authorized by the HIT-Kit license agreement.
+\o ......................................................................................
+\# Current Window: window(2)
+\o Loading simulator default settings.
+\o //
+\o //  Calibre Skill Interface * (v2024.4_12.9) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\o Loading simulator default settings.
+\o *Info*    Client has finished starting ... 
+\o 
+\o Loading vdsil.cxt 
+\p hitkit: ams_4.10  Tech: c35b4c3  User: saul 
+\w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 210735' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
+\o Loading vqp.cxt 
+\o Loading hdlPkg.cxt 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o Loading simui.cxt 
+\o 	Library      = CHARACTERIZATION
+\o 	Cell         = GM_ID_PMOS
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = CHARACTERIZATION:GM_ID_PMOS:1_none_Interactive.1
+\o 	Results DB   = /home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1.rdb
+\o 	Results Dir  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/4/CHARACTERIZATION:GM_ID_PMOS:1
+\o 	Results Loc  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim
+\o 	Setup DB loc = /home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION/GM_ID_PMOS/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o Loading viva.cxt 
+\o Loading spectrei.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\# Memory report: using         375 MB, process size 2,071 MB at UTC 2026.03.05 10:26:47.152
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Loading monte.cxt 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 7) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "2.511886432n"
+\o Setting var L = "1u"
+\o Setting var NF = "1"
+\o Setting var VDS2 = "2"
+\o Setting var W = "10u"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/7/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/7/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 7)
+\o 
+\o generate netlist...
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\# [10:26:47.441856] Periodic Lic check successful
+\# [10:26:47.441857] Feature usage summary:
+\o Begin Incremental Netlisting Mar  5 10:26:47 2026
+\o End netlisting Mar  5 10:26:47 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 7).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/7/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o Loading paraplot.cxt 
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 7) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 12) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "5.411695265n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/12/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/12/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 12)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:48 2026
+\o End netlisting Mar  5 10:26:48 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 12).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/12/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 12) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 17) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "11.65914401n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/17/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/17/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 17)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:49 2026
+\o End netlisting Mar  5 10:26:49 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 17).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/17/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 17) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 22) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "25.11886432n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/22/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/22/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 22)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:50 2026
+\o End netlisting Mar  5 10:26:50 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 22).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/22/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 22) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 27) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "54.11695265n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/27/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/27/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 27)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:51 2026
+\o End netlisting Mar  5 10:26:51 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 27).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/27/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 27) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 32) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "116.5914401n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/32/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/32/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 32)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:53 2026
+\o End netlisting Mar  5 10:26:53 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 32).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/32/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 32) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\# Available memory:         57,742 MB at UTC 2026.03.05 10:26:54.074
+\# Memory report: Maximum memory size now 58,178 MB at UTC 2026.03.05 10:26:54.074
+\# Thread usage report: 22 active threads, active load 1.40 at UTC 2026.03.05 10:26:54.074
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 37) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "251.1886432n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/37/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/37/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 37)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:54 2026
+\o End netlisting Mar  5 10:26:54 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 37).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/37/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 37) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 42) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "541.1695265n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/42/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/42/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 42)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:55 2026
+\o End netlisting Mar  5 10:26:55 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 42).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/42/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 42) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 47) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "1.165914401u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/47/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/47/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 47)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:56 2026
+\o End netlisting Mar  5 10:26:56 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 47).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/47/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 47) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 52) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "2.511886432u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/52/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/52/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 52)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:57 2026
+\o End netlisting Mar  5 10:26:57 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 52).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/52/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 52) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 57) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "5.411695265u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/57/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/57/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 57)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:58 2026
+\o End netlisting Mar  5 10:26:58 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 57).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/57/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 57) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 62) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "11.65914401u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/62/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/62/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 62)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:26:59 2026
+\o End netlisting Mar  5 10:26:59 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 62).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/62/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 62) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 67) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "25.11886432u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/67/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/67/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 67)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:27:00 2026
+\o End netlisting Mar  5 10:27:00 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 67).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/67/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 67) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 72) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "54.11695265u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/72/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/72/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 72)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:27:01 2026
+\o End netlisting Mar  5 10:27:01 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (1 72).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.1/72/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 72) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = CHARACTERIZATION
+\o 	Cell         = GM_ID_PMOS
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = CHARACTERIZATION:GM_ID_PMOS:1_none_Interactive.2
+\o 	Results DB   = /home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2.rdb
+\o 	Results Dir  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/1/CHARACTERIZATION:GM_ID_PMOS:1
+\o 	Results Loc  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim
+\o 	Setup DB loc = /home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION/GM_ID_PMOS/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (2 3) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "1u"
+\o Setting var IDS2 = "1.359356391n"
+\o Setting var L = "1u"
+\o Setting var NF = "1"
+\o Setting var VDS = "2"
+\o Setting var VDS2 = "2"
+\o Setting var W = "10u"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/3/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/3/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (2 3)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:30:58 2026
+\o WARNING (OSSHNL-226): There are more design variables used in the current netlisting session as
+\o compared to the last session in the current run directory. The netlist(s)
+\o generated in the last netlisting session cannot be reused for incremental
+\o netlisting. Therefore re-netlisting the design.
+\o 
+\o Loading json.cxt 
+\o End netlisting Mar  5 10:30:58 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    5
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (2 3).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/3/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (2 3) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (2 8) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS2 = "2.928644565n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/8/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/8/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (2 8)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:30:59 2026
+\o End netlisting Mar  5 10:30:59 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (2 8).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.2/8/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o *Info*    Current simulation for points ((2 8)).
+\o *Info*    (ADE-3072): Simulation stopped because you selected the
+\o           'Stop Simulation' command in ADE.
+\o 
+\o ERROR (ADE-3036): Errors encountered during simulation. The simulator run log has not been generated.
+\o         Possible cause could be an invalid command line option for the version of the simulator
+\o         you are running. Choose Setup->Environment and verify that the command line options
+\o         specified in the userCmdLineOption field are supported for the simulator.
+\o         Alternatively, run the simulator standalone using the runSimulation file in the netlist
+\o         directory to know the exact cause of the error.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (2 8) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = CHARACTERIZATION
+\o 	Cell         = GM_ID_PMOS
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = CHARACTERIZATION:GM_ID_PMOS:1_none_Interactive.3
+\o 	Results DB   = /home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3.rdb
+\o 	Results Dir  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/1/CHARACTERIZATION:GM_ID_PMOS:1
+\o 	Results Loc  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/AMS_35_V4_MINIMAL/Sim
+\o 	Setup DB loc = /home/saul/projects/AMS_35_V4_MINIMAL/CHARACTERIZATION/GM_ID_PMOS/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 5) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "1.847849797n"
+\o Setting var L = "1u"
+\o Setting var NF = "1"
+\o Setting var VDS = "2"
+\o Setting var W = "10u"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/5/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/5/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 5)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:38 2026
+\o WARNING (OSSHNL-225): The design variable 'VDS2', used in the last netlisting session in the current
+\o run directory is not used in this netlisting session. The netlist(s) generated
+\o in the last netlisting session cannot be reused for incremental netlisting.
+\o Therefore re-netlisting the design.
+\o 
+\o End netlisting Mar  5 10:31:38 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    5
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 5).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/5/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 5) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 8) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "2.928644565n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/8/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/8/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 8)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:40 2026
+\o End netlisting Mar  5 10:31:40 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 8).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/8/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 8) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 13) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "6.309573445n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/13/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/13/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 13)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:41 2026
+\o End netlisting Mar  5 10:31:41 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 13).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/13/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 13) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 18) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "13.59356391n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/18/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/18/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 18)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:42 2026
+\o End netlisting Mar  5 10:31:42 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 18).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/18/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 18) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 23) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "29.28644565n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/23/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/23/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 23)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:43 2026
+\o End netlisting Mar  5 10:31:43 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 23).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/23/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 23) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 28) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "63.09573445n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/28/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/28/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 28)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:44 2026
+\o End netlisting Mar  5 10:31:44 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 28).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/28/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 28) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 33) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "135.9356391n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/33/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/33/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 33)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:45 2026
+\o End netlisting Mar  5 10:31:45 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 33).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/33/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 33) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 38) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "292.8644565n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/38/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/38/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 38)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:46 2026
+\o End netlisting Mar  5 10:31:46 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 38).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/38/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 38) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 43) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "630.9573445n"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/43/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/43/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 43)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:47 2026
+\o End netlisting Mar  5 10:31:47 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 43).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/43/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 43) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 48) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "1.359356391u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/48/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/48/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 48)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:48 2026
+\o End netlisting Mar  5 10:31:48 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 48).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/48/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 48) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 53) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "2.928644565u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/53/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/53/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 53)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:49 2026
+\o End netlisting Mar  5 10:31:49 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 53).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/53/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 53) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 58) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "6.309573445u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/58/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/58/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 58)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:50 2026
+\o End netlisting Mar  5 10:31:50 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 58).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/58/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 58) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 63) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "13.59356391u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/63/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/63/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 63)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:51 2026
+\o End netlisting Mar  5 10:31:51 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 63).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/63/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 63) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 68) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "29.28644565u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/68/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/68/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 68)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:53 2026
+\o End netlisting Mar  5 10:31:53 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 68).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/68/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 68) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 73) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "63.09573445u"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/73/CHARACTERIZATION:GM_ID_PMOS:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/73/CHARACTERIZATION:GM_ID_PMOS:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 73)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Mar  5 10:31:54 2026
+\o End netlisting Mar  5 10:31:54 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ] for Point ID (3 73).
+\o 
+\o Delete psf data in /home/saul/projects/AMS_35_V4_MINIMAL/Sim/CHARACTERIZATION/GM_ID_PMOS/adexl/results/data/Interactive.3/73/CHARACTERIZATION:GM_ID_PMOS:1/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 73) on testbench [
+\o           CHARACTERIZATION:GM_ID_PMOS:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\# Lic Summary:
+\# [10:34:46.196976] Cdslmd servers:3000@lic08.ug.kth.se:29000@lic06.ug.kth.se
+\# [10:34:46.196984] Feature usage summary:
+\# Memory report: on exit            449 MB, process size 2,256 MB at UTC 2026.03.05 10:34:46.197
+\# Memory report: peak usage         449 MB, process size 2,258 MB

@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Mar 10 06:30:59 2026
+// Design library name: CHARACTERIZATION
+// Design cell name: NOISE_NMOS
+// Design view name: schematic
+simulator lang=spectre
+global 0

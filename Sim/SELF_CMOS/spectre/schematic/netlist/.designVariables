@@ -1,0 +1,2 @@
+parameters W1=1e-05 L1=2e-06 NF1=5 VDS2=1.2 VDS1=1.5 IDS2=1e-07 \
+    IDS1=1.5e-05 W2=8e-06 L2=3e-06 NF2=12

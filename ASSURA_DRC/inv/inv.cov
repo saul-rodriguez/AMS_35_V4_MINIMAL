@@ -1,0 +1,42 @@
+================================================================================
+Rule No. 6719 : PO_R_1 Minimum density of POLY1 area [%] = 14
+
+Real Error Count : 1; Flat Error Count : 1                     
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout_bk INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1  
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1           X2           Y2    
+
+  1        1                 -0.250        0.500        6.300        9.000
+
+Shape               Environments Status & Error Marker
+
+         1           X1         Y1         X2         Y2    Cov        Real area
+
+   1     X       -0.250      0.500      6.300      9.000  0.059            3.274
+================================================================================
+Rule No. 6913 : M1_R_1 Minimum density of MET1 area [%] = 30
+
+Real Error Count : 1; Flat Error Count : 1                     
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv layout_bk INV
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1  
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1           X2           Y2    
+
+  1        1                 -0.250        0.500        6.300        9.000
+
+Shape               Environments Status & Error Marker
+
+         1           X1         Y1         X2         Y2    Cov        Real area
+
+   1     X       -0.250      0.500      6.300      9.000  0.221           12.293

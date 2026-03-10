@@ -1,0 +1,1 @@
+{"hierarchy":{"top_level":1,"1":{"insts":{"C0":5,"V1":4,"I0":2,"V0":3}}},"modelMap":{"inv":[2],"vsource":[4,3],"capacitor":[5]},"cellviews":[["INV","inv_tb","schematic"],["TEST_PDK","inv","veriloga"],["analogLib","vdc","spectre"],["analogLib","vpulse","spectre"],["analogLib","cap","spectre"]]}
